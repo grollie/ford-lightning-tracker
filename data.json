@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-11-30T08:09:28-05:00",
+    "lastUpdated":  "2026-11-30T14:09:51-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4248,7 +4248,7 @@
                          "id":  "1FTVW5L73RWG03237",
                          "year":  2024,
                          "trim":  "Lariat",
-                         "mileage":  12362,
+                         "mileage":  12373,
                          "location":  "Kent, WA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4258,27 +4258,21 @@
                          "status":  "active",
                          "prices":  [
                                         {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796954287",
-                                            "price":  63987
-                                        },
-                                        {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465049191",
                                             "price":  64187
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/36d26995-d3e1-4a1d-8111-a113729959d9/",
-                                            "price":  63987
                                         }
                                     ],
-                         "lowestPrice":  63987,
-                         "lowestSource":  "AutoTrader",
+                         "lowestPrice":  64187,
+                         "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-24",
                                                   "price":  63987
+                                              },
+                                              {
+                                                  "date":  "2026-11-30",
+                                                  "price":  64187
                                               }
                                           ]
                      },
