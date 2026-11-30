@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-11-30T02:15:01-05:00",
+    "lastUpdated":  "2026-11-30T02:19:49-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -757,7 +757,7 @@
                          "id":  "1FT6W1EV0PWG35259",
                          "year":  2023,
                          "trim":  "XLT",
-                         "mileage":  12523,
+                         "mileage":  12594,
                          "location":  "Medina, NY",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -810,7 +810,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-10-19",
-                         "status":  "active",
+                         "status":  "removed",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-10-19",
@@ -851,7 +851,8 @@
                                         }
                                     ],
                          "lowestPrice":  60000,
-                         "lowestSource":  "Cars.com"
+                         "lowestSource":  "Cars.com",
+                         "removedDate":  "2026-11-30"
                      },
                      {
                          "id":  "1FT6W3LU0SWG31405",
@@ -1136,7 +1137,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-10-28",
-                         "status":  "active",
+                         "status":  "removed",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-10-28",
@@ -1164,7 +1165,8 @@
                                         }
                                     ],
                          "lowestPrice":  63048,
-                         "lowestSource":  "Cars.com"
+                         "lowestSource":  "Cars.com",
+                         "removedDate":  "2026-11-30"
                      },
                      {
                          "id":  "1FT6W5L79SWG21803",
@@ -2133,7 +2135,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-06",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -2162,7 +2164,8 @@
                                                   "date":  "2026-11-25",
                                                   "price":  67255
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-11-30"
                      },
                      {
                          "id":  "1FTVW3L72SWG05703",
@@ -2201,7 +2204,7 @@
                          "id":  "1FT6W3LU6SWG26113",
                          "year":  2025,
                          "trim":  "Flash",
-                         "mileage":  15610,
+                         "mileage":  13890,
                          "location":  "Hoover, AL",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -2245,7 +2248,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-06",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -2265,7 +2268,8 @@
                                                   "date":  "2026-11-06",
                                                   "price":  62170
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-11-30"
                      },
                      {
                          "id":  "1FT6W1EV6PWG50719",
@@ -2288,7 +2292,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/463594572",
-                                            "price":  69343
+                                            "price":  64396
                                         }
                                     ],
                          "lowestPrice":  64396,
@@ -2348,7 +2352,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-07",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -2372,7 +2376,8 @@
                                                   "date":  "2026-11-12",
                                                   "price":  51980
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-11-30"
                      },
                      {
                          "id":  "1FT6W1EV4PWG51786",
@@ -2642,7 +2647,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/463859470",
-                                            "price":  56043
+                                            "price":  55870
                                         }
                                     ],
                          "lowestPrice":  55870,
@@ -2697,7 +2702,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-10",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -2726,7 +2731,8 @@
                                                   "date":  "2026-11-21",
                                                   "price":  58698
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-11-30"
                      },
                      {
                          "id":  "1FT6W5L72SWG14756",
@@ -2898,7 +2904,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464133570",
-                                            "price":  53053
+                                            "price":  52752
                                         }
                                     ],
                          "lowestPrice":  52752,
@@ -3801,7 +3807,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464713455",
-                                            "price":  61900
+                                            "price":  61600
                                         }
                                     ],
                          "lowestPrice":  61600,
@@ -4006,15 +4012,19 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/462003621",
-                                            "price":  58297
+                                            "price":  57793
                                         }
                                     ],
-                         "lowestPrice":  58297,
+                         "lowestPrice":  57793,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-22",
                                                   "price":  58297
+                                              },
+                                              {
+                                                  "date":  "2026-11-30",
+                                                  "price":  57793
                                               }
                                           ]
                      },
@@ -4168,7 +4178,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-23",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -4193,7 +4203,8 @@
                                                   "date":  "2026-11-23",
                                                   "price":  64990
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-11-30"
                      },
                      {
                          "id":  "1FT6W3L75RWG27533",
@@ -4586,7 +4597,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465174345",
-                                            "price":  67322
+                                            "price":  65122
                                         }
                                     ],
                          "lowestPrice":  65122,
