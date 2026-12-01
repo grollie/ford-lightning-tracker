@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-11-30T14:09:51-05:00",
+    "lastUpdated":  "2026-11-30T20:06:36-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1363,7 +1363,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/794378883",
-                                            "price":  53945
+                                            "price":  53975
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -1377,7 +1377,7 @@
                                         }
                                     ],
                          "lowestPrice":  53945,
-                         "lowestSource":  "AutoTrader"
+                         "lowestSource":  "Cars.com"
                      },
                      {
                          "id":  "1FT6W7L71RWG27763",
@@ -2542,7 +2542,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795547217",
-                                            "price":  56883
+                                            "price":  55993
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -2867,10 +2867,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795449067",
-                                            "price":  64716
+                                            "price":  64713
                                         }
                                     ],
-                         "lowestPrice":  64716,
+                         "lowestPrice":  64713,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -2880,6 +2880,10 @@
                                               {
                                                   "date":  "2026-11-20",
                                                   "price":  64716
+                                              },
+                                              {
+                                                  "date":  "2026-11-30",
+                                                  "price":  64713
                                               }
                                           ]
                      },
@@ -4759,15 +4763,19 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797246817",
-                                            "price":  50763
+                                            "price":  50463
                                         }
                                     ],
-                         "lowestPrice":  50763,
+                         "lowestPrice":  50463,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-30",
                                                   "price":  50763
+                                              },
+                                              {
+                                                  "date":  "2026-11-30",
+                                                  "price":  50463
                                               }
                                           ]
                      },
