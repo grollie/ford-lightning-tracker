@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-01T02:08:47-05:00",
+    "lastUpdated":  "2026-12-01T02:10:18-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1899,7 +1899,7 @@
                          "id":  "1FT6W1EVXPWG16816",
                          "year":  2023,
                          "trim":  "Platinum",
-                         "mileage":  17782,
+                         "mileage":  17787,
                          "location":  "Kent, WA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4789,7 +4789,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-30",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -4808,7 +4808,8 @@
                                                   "date":  "2026-11-30",
                                                   "price":  50463
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-01"
                      },
                      {
                          "id":  "1FT6W7L78RWG08577",
