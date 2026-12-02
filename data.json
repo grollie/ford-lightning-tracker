@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-02T02:13:35-05:00",
+    "lastUpdated":  "2026-12-02T08:11:52-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4601,14 +4601,23 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464896019",
                                             "price":  62227
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/7961b24f-97a3-4190-aba4-fbd6cfdf67bf/",
+                                            "price":  62192
                                         }
                                     ],
-                         "lowestPrice":  62227,
-                         "lowestSource":  "CarGurus",
+                         "lowestPrice":  62192,
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-25",
                                                   "price":  62227
+                                              },
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  62192
                                               }
                                           ]
                      },
@@ -5120,6 +5129,62 @@
                                               {
                                                   "date":  "2026-12-01",
                                                   "price":  53991
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W5L72SWG06012",
+                         "year":  2025,
+                         "trim":  "Lariat",
+                         "mileage":  17366,
+                         "location":  "Clermont, FL",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-02",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797472595",
+                                            "price":  60591
+                                        }
+                                    ],
+                         "lowestPrice":  60591,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  60591
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU2SWG14170",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  19224,
+                         "location":  "Miami, FL",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-02",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797466413",
+                                            "price":  53888
+                                        }
+                                    ],
+                         "lowestPrice":  53888,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  53888
                                               }
                                           ]
                      }
