@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-02T14:11:22-05:00",
+    "lastUpdated":  "2026-12-02T14:14:02-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3558,7 +3558,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-18",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -3578,7 +3578,8 @@
                                                   "date":  "2026-11-18",
                                                   "price":  62776
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-02"
                      },
                      {
                          "id":  "1FT6W5L74SWG28349",
