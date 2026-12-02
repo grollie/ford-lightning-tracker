@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-02T08:15:46-05:00",
+    "lastUpdated":  "2026-12-02T14:11:22-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4290,16 +4290,16 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-24",
-                         "status":  "removed",
+                         "status":  "active",
                          "prices":  [
                                         {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/465049191",
-                                            "price":  64187
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/36d26995-d3e1-4a1d-8111-a113729959d9/",
+                                            "price":  63987
                                         }
                                     ],
-                         "lowestPrice":  64187,
-                         "lowestSource":  "CarGurus",
+                         "lowestPrice":  63987,
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-24",
@@ -4308,9 +4308,12 @@
                                               {
                                                   "date":  "2026-11-30",
                                                   "price":  64187
+                                              },
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  63987
                                               }
-                                          ],
-                         "removedDate":  "2026-11-30"
+                                          ]
                      },
                      {
                          "id":  "1FT6W7L70SWG00088",
@@ -5230,6 +5233,34 @@
                                               {
                                                   "date":  "2026-12-02",
                                                   "price":  58997
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W7L76RWG29654",
+                         "year":  2024,
+                         "trim":  "Platinum",
+                         "mileage":  17035,
+                         "location":  "Cleveland, TN",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-02",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797560210",
+                                            "price":  67297
+                                        }
+                                    ],
+                         "lowestPrice":  67297,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  67297
                                               }
                                           ]
                      }
