@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-02T08:11:52-05:00",
+    "lastUpdated":  "2026-12-02T08:15:46-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3210,14 +3210,14 @@
                          "id":  "1FT6W1EV0PWG17232",
                          "year":  2023,
                          "trim":  "Platinum",
-                         "mileage":  12825,
+                         "mileage":  62428,
                          "location":  "Elizabeth City, NC",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-13",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -3236,7 +3236,8 @@
                                                   "date":  "2026-11-25",
                                                   "price":  59895
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-02"
                      },
                      {
                          "id":  "1FT6W5L75SWG08921",
@@ -4489,7 +4490,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-25",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -4512,7 +4513,8 @@
                                                   "date":  "2026-12-01",
                                                   "price":  60391
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-02"
                      },
                      {
                          "id":  "1FTVW3LU4SWG09533",
@@ -5149,6 +5151,11 @@
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797472595",
                                             "price":  60591
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465637029",
+                                            "price":  60591
                                         }
                                     ],
                          "lowestPrice":  60591,
@@ -5177,6 +5184,11 @@
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797466413",
                                             "price":  53888
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465622158",
+                                            "price":  53888
                                         }
                                     ],
                          "lowestPrice":  53888,
@@ -5185,6 +5197,39 @@
                                               {
                                                   "date":  "2026-12-02",
                                                   "price":  53888
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W5L78RWG14173",
+                         "year":  2024,
+                         "trim":  "Lariat",
+                         "mileage":  18769,
+                         "location":  "Columbia, MD",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-02",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465618257",
+                                            "price":  58997
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/18de9d5a-c810-49bd-bd70-0e9114169c81/",
+                                            "price":  58997
+                                        }
+                                    ],
+                         "lowestPrice":  58997,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  58997
                                               }
                                           ]
                      }
