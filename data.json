@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-01T14:10:31-05:00",
+    "lastUpdated":  "2026-12-01T20:13:06-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -34,7 +34,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-09-28",
-                         "status":  "active",
+                         "status":  "removed",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-09-28",
@@ -75,7 +75,8 @@
                                         }
                                     ],
                          "lowestPrice":  56495,
-                         "lowestSource":  "AutoTrader"
+                         "lowestSource":  "AutoTrader",
+                         "removedDate":  "2026-12-01"
                      },
                      {
                          "id":  "1FT6W7L78RWG28084",
@@ -472,7 +473,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-10-18",
-                         "status":  "active",
+                         "status":  "removed",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-10-18",
@@ -505,7 +506,8 @@
                                         }
                                     ],
                          "lowestPrice":  64489,
-                         "lowestSource":  "AutoTrader"
+                         "lowestSource":  "AutoTrader",
+                         "removedDate":  "2026-12-01"
                      },
                      {
                          "id":  "1FT6W3LU4SWG20102",
@@ -1310,6 +1312,10 @@
                                               {
                                                   "date":  "2026-11-24",
                                                   "price":  66436
+                                              },
+                                              {
+                                                  "date":  "2026-12-01",
+                                                  "price":  65988
                                               }
                                           ],
                          "prices":  [
@@ -1317,10 +1323,15 @@
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/6932cc25-4e23-4f1c-830a-b8880e96099c/",
                                             "price":  66436
+                                        },
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797471926",
+                                            "price":  65988
                                         }
                                     ],
-                         "lowestPrice":  66436,
-                         "lowestSource":  "Cars.com"
+                         "lowestPrice":  65988,
+                         "lowestSource":  "AutoTrader"
                      },
                      {
                          "id":  "1FT6W3L78RWG26697",
@@ -4482,11 +4493,6 @@
                          "status":  "active",
                          "prices":  [
                                         {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797055739",
-                                            "price":  60881
-                                        },
-                                        {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465170059",
                                             "price":  60391
@@ -4583,7 +4589,7 @@
                          "id":  "1FT6W5L77SWG30273",
                          "year":  2025,
                          "trim":  "Lariat",
-                         "mileage":  3607,
+                         "mileage":  3615,
                          "location":  "The Dalles, OR",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4937,6 +4943,11 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465523509",
                                             "price":  59900
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/d3001dd0-95f0-4fb3-aa30-bb4d6ac1a1c4/",
+                                            "price":  59900
                                         }
                                     ],
                          "lowestPrice":  59900,
@@ -5046,7 +5057,7 @@
                          "id":  "1FTVW3LUXSWG27566",
                          "year":  2025,
                          "trim":  "Flash",
-                         "mileage":  15086,
+                         "mileage":  15973,
                          "location":  "Humble, TX",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -5072,6 +5083,34 @@
                                               {
                                                   "date":  "2026-12-01",
                                                   "price":  55141
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L77RWG17604",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  18383,
+                         "location":  "Scottsdale, AZ",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-01",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465613419",
+                                            "price":  53991
+                                        }
+                                    ],
+                         "lowestPrice":  53991,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-01",
+                                                  "price":  53991
                                               }
                                           ]
                      }
