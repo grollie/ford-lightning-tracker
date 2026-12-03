@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-03T08:07:35-05:00",
+    "lastUpdated":  "2026-12-03T08:12:28-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -5172,7 +5172,7 @@
                          "id":  "1FT6W5L72SWG06012",
                          "year":  2025,
                          "trim":  "Lariat",
-                         "mileage":  17366,
+                         "mileage":  17399,
                          "location":  "Clermont, FL",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -5189,6 +5189,11 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465637029",
+                                            "price":  60591
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/966ef881-d798-47d4-be49-63f9a11daab8/",
                                             "price":  60591
                                         }
                                     ],
@@ -5414,10 +5419,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797616582",
-                                            "price":  54526
+                                            "price":  56706
                                         }
                                     ],
-                         "lowestPrice":  54526,
+                         "lowestPrice":  56706,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5427,6 +5432,10 @@
                                               {
                                                   "date":  "2026-12-02",
                                                   "price":  54526
+                                              },
+                                              {
+                                                  "date":  "2026-12-03",
+                                                  "price":  56706
                                               }
                                           ]
                      },
@@ -5455,6 +5464,34 @@
                                               {
                                                   "date":  "2026-12-03",
                                                   "price":  57975
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W5L73RWG17353",
+                         "year":  2024,
+                         "trim":  "Lariat",
+                         "mileage":  15048,
+                         "location":  "Morgan Hill, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-03",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465778950",
+                                            "price":  58999
+                                        }
+                                    ],
+                         "lowestPrice":  58999,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-03",
+                                                  "price":  58999
                                               }
                                           ]
                      }
