@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-03T08:12:28-05:00",
+    "lastUpdated":  "2026-12-03T14:08:54-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -5484,6 +5484,11 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465778950",
                                             "price":  58999
+                                        },
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797685395",
+                                            "price":  58999
                                         }
                                     ],
                          "lowestPrice":  58999,
@@ -5492,6 +5497,62 @@
                                               {
                                                   "date":  "2026-12-03",
                                                   "price":  58999
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU7SWG24287",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  14481,
+                         "location":  "San Diego, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-03",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797684592",
+                                            "price":  56991
+                                        }
+                                    ],
+                         "lowestPrice":  56991,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-03",
+                                                  "price":  56991
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W5L75SWG15030",
+                         "year":  2025,
+                         "trim":  "Lariat",
+                         "mileage":  19334,
+                         "location":  "Rancho Santa Margarita, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-03",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797660401",
+                                            "price":  62671
+                                        }
+                                    ],
+                         "lowestPrice":  62671,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-03",
+                                                  "price":  62671
                                               }
                                           ]
                      }
