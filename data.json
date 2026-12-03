@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-03T02:07:25-05:00",
+    "lastUpdated":  "2026-12-03T02:12:05-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -2414,7 +2414,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-07",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -2438,7 +2438,8 @@
                                                   "date":  "2026-11-15",
                                                   "price":  62405
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-03"
                      },
                      {
                          "id":  "1FT6W7L7XRWG11576",
@@ -4299,7 +4300,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-24",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "Cars.com",
@@ -4322,7 +4323,8 @@
                                                   "date":  "2026-12-02",
                                                   "price":  63987
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-03"
                      },
                      {
                          "id":  "1FT6W7L70SWG00088",
@@ -5413,6 +5415,34 @@
                                               {
                                                   "date":  "2026-12-02",
                                                   "price":  54526
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU9SWG07930",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  17396,
+                         "location":  "Huntington, WV",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-03",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795360893",
+                                            "price":  57975
+                                        }
+                                    ],
+                         "lowestPrice":  57975,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-03",
+                                                  "price":  57975
                                               }
                                           ]
                      }
