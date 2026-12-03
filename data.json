@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-03T14:08:54-05:00",
+    "lastUpdated":  "2026-12-03T14:10:18-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3609,7 +3609,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-18",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -3624,7 +3624,8 @@
                                                   "date":  "2026-11-18",
                                                   "price":  61895
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-03"
                      },
                      {
                          "id":  "1FT6W3L71RWG13189",
@@ -5019,7 +5020,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-30",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "Cars.com",
@@ -5034,7 +5035,8 @@
                                                   "date":  "2026-11-30",
                                                   "price":  60000
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-03"
                      },
                      {
                          "id":  "1FT6W1EV7PWG07619",
@@ -5508,7 +5510,7 @@
                          "location":  "San Diego, CA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
+                         "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-03",
                          "status":  "active",
@@ -5517,6 +5519,11 @@
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797684592",
                                             "price":  56991
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465739429",
+                                            "price":  57113
                                         }
                                     ],
                          "lowestPrice":  56991,
@@ -5544,6 +5551,11 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797660401",
+                                            "price":  62671
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465795700",
                                             "price":  62671
                                         }
                                     ],
