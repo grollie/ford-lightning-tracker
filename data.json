@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-02T20:07:09-05:00",
+    "lastUpdated":  "2026-12-02T20:12:17-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4554,11 +4554,11 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/55eca293-6a6b-4bdd-ac18-8ae01a00f5ca/",
-                                            "price":  57999
+                                            "price":  57499
                                         }
                                     ],
-                         "lowestPrice":  57914,
-                         "lowestSource":  "AutoTrader",
+                         "lowestPrice":  57499,
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-25",
@@ -4567,6 +4567,10 @@
                                               {
                                                   "date":  "2026-11-25",
                                                   "price":  57914
+                                              },
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  57499
                                               }
                                           ]
                      },
@@ -5262,6 +5266,11 @@
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797560210",
                                             "price":  67229
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465680816",
+                                            "price":  67297
                                         }
                                     ],
                          "lowestPrice":  67229,
@@ -5274,6 +5283,132 @@
                                               {
                                                   "date":  "2026-12-02",
                                                   "price":  67229
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FTVW3L72SWG02137",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  11014,
+                         "location":  "Fort Walton Beach, FL",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-02",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797530703",
+                                            "price":  55990
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465676099",
+                                            "price":  54995
+                                        }
+                                    ],
+                         "lowestPrice":  54995,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  54995
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W1EVXPWG13690",
+                         "year":  2023,
+                         "trim":  "Platinum",
+                         "mileage":  18864,
+                         "location":  "Fuquay Varina, NC",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-02",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796095483",
+                                            "price":  60894
+                                        }
+                                    ],
+                         "lowestPrice":  60894,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  60894
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W1EV7NWG08668",
+                         "year":  2022,
+                         "trim":  "Platinum",
+                         "mileage":  8213,
+                         "location":  "Cranston, RI",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-02",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465573705",
+                                            "price":  55399
+                                        },
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797420084",
+                                            "price":  55399
+                                        }
+                                    ],
+                         "lowestPrice":  55399,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  55399
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU6SWG09036",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  12392,
+                         "location":  "Redlands, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-11-06",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797616582",
+                                            "price":  54526
+                                        }
+                                    ],
+                         "lowestPrice":  54526,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-11-06",
+                                                  "price":  57152
+                                              },
+                                              {
+                                                  "date":  "2026-12-02",
+                                                  "price":  54526
                                               }
                                           ]
                      }
