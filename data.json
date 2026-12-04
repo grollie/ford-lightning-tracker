@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-04T08:09:37-05:00",
+    "lastUpdated":  "2026-12-04T14:10:09-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1303,7 +1303,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-10-28",
-                         "status":  "active",
+                         "status":  "removed",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-10-28",
@@ -1335,7 +1335,8 @@
                                         }
                                     ],
                          "lowestPrice":  65988,
-                         "lowestSource":  "AutoTrader"
+                         "lowestSource":  "AutoTrader",
+                         "removedDate":  "2026-12-04"
                      },
                      {
                          "id":  "1FT6W3L78RWG26697",
@@ -3149,23 +3150,13 @@
                          "status":  "active",
                          "prices":  [
                                         {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796129721",
-                                            "price":  63987
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/6ee744c5-0125-4e30-9c12-bb50d1d340c3/",
-                                            "price":  63987
-                                        },
-                                        {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464165779",
                                             "price":  64187
                                         }
                                     ],
-                         "lowestPrice":  63987,
-                         "lowestSource":  "AutoTrader",
+                         "lowestPrice":  64187,
+                         "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-13",
@@ -3178,6 +3169,10 @@
                                               {
                                                   "date":  "2026-11-22",
                                                   "price":  63987
+                                              },
+                                              {
+                                                  "date":  "2026-12-04",
+                                                  "price":  64187
                                               }
                                           ]
                      },
@@ -5651,6 +5646,39 @@
                                               {
                                                   "date":  "2026-12-04",
                                                   "price":  56585
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU1SWG10921",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  15771,
+                         "location":  "Irvine, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-04",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797793504",
+                                            "price":  54270
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465991817",
+                                            "price":  54270
+                                        }
+                                    ],
+                         "lowestPrice":  54270,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-04",
+                                                  "price":  54270
                                               }
                                           ]
                      }
