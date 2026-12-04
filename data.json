@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-04T02:14:09-05:00",
+    "lastUpdated":  "2026-12-04T08:09:37-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3813,7 +3813,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796710587",
-                                            "price":  62892
+                                            "price":  60894
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -3826,7 +3826,7 @@
                                             "price":  62892
                                         }
                                     ],
-                         "lowestPrice":  62892,
+                         "lowestPrice":  60894,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -3840,6 +3840,10 @@
                                               {
                                                   "date":  "2026-11-27",
                                                   "price":  62892
+                                              },
+                                              {
+                                                  "date":  "2026-12-04",
+                                                  "price":  60894
                                               }
                                           ]
                      },
@@ -5147,14 +5151,23 @@
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797467264",
                                             "price":  55216
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/432b4fc2-7e67-4451-8b6b-7fac4d8f0cc3/",
+                                            "price":  54991
                                         }
                                     ],
-                         "lowestPrice":  55141,
-                         "lowestSource":  "CarGurus",
+                         "lowestPrice":  54991,
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-01",
                                                   "price":  55141
+                                              },
+                                              {
+                                                  "date":  "2026-12-04",
+                                                  "price":  54991
                                               }
                                           ]
                      },
@@ -5592,6 +5605,11 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465795700",
                                             "price":  62671
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/c7232702-0551-4d3a-8a41-c34abe50b33f/",
+                                            "price":  62671
                                         }
                                     ],
                          "lowestPrice":  62671,
@@ -5600,6 +5618,39 @@
                                               {
                                                   "date":  "2026-12-03",
                                                   "price":  62671
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU8SWG13234",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  7019,
+                         "location":  "Beverly, MA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-04",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797722352",
+                                            "price":  56585
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465873169",
+                                            "price":  56585
+                                        }
+                                    ],
+                         "lowestPrice":  56585,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-04",
+                                                  "price":  56585
                                               }
                                           ]
                      }
