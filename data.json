@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-04T02:12:00-05:00",
+    "lastUpdated":  "2026-12-04T02:14:09-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1443,7 +1443,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-10-28",
-                         "status":  "active",
+                         "status":  "removed",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-10-28",
@@ -1470,7 +1470,8 @@
                                         }
                                     ],
                          "lowestPrice":  55030,
-                         "lowestSource":  "CarGurus"
+                         "lowestSource":  "CarGurus",
+                         "removedDate":  "2026-12-04"
                      },
                      {
                          "id":  "1FT6W3LUXSWG27796",
