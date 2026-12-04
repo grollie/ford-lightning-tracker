@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-03T20:10:30-05:00",
+    "lastUpdated":  "2026-12-03T20:10:59-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3923,7 +3923,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-20",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "Cars.com",
@@ -3942,7 +3942,8 @@
                                                   "date":  "2026-11-24",
                                                   "price":  68645
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-03"
                      },
                      {
                          "id":  "1FT6W3LU7SWG13449",
