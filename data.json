@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-05T14:07:14-05:00",
+    "lastUpdated":  "2026-12-05T14:11:18-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -5689,7 +5689,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-04",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -5709,7 +5709,8 @@
                                                   "date":  "2026-12-04",
                                                   "price":  54270
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-05"
                      },
                      {
                          "id":  "1FT6W1EV2PWG25347",
