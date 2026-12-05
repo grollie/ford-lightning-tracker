@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-05T08:10:15-05:00",
+    "lastUpdated":  "2026-12-05T14:07:14-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3832,7 +3832,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/61cf7372-6218-4627-bfac-456586abbb59/",
-                                            "price":  62892
+                                            "price":  60894
                                         }
                                     ],
                          "lowestPrice":  60894,
