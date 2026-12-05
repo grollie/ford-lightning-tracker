@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-05T02:09:29-05:00",
+    "lastUpdated":  "2026-12-05T08:10:15-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -2207,7 +2207,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-06",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "Cars.com",
@@ -2227,7 +2227,8 @@
                                                   "date":  "2026-11-06",
                                                   "price":  57998
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-05"
                      },
                      {
                          "id":  "1FT6W3LU6SWG26113",
@@ -3016,7 +3017,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464037696",
-                                            "price":  59493
+                                            "price":  54993
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -4661,7 +4662,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-25",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -4685,7 +4686,8 @@
                                                   "date":  "2026-12-02",
                                                   "price":  62192
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-05"
                      },
                      {
                          "id":  "1FT6W1EV1PWG17241",
@@ -5759,6 +5761,11 @@
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/2fe1429a-3a30-4496-af53-8ae56a5b3be6/",
                                             "price":  61987
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/466072700",
+                                            "price":  62187
                                         }
                                     ],
                          "lowestPrice":  61987,
@@ -5767,6 +5774,34 @@
                                               {
                                                   "date":  "2026-12-05",
                                                   "price":  61987
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W5L7XSWG18926",
+                         "year":  2025,
+                         "trim":  "Lariat",
+                         "mileage":  11373,
+                         "location":  "Reno, NV",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-05",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/465842696",
+                                            "price":  64304
+                                        }
+                                    ],
+                         "lowestPrice":  64304,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-05",
+                                                  "price":  64304
                                               }
                                           ]
                      }
