@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-05T02:08:41-05:00",
+    "lastUpdated":  "2026-12-05T02:09:29-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -5706,6 +5706,67 @@
                                               {
                                                   "date":  "2026-12-04",
                                                   "price":  54270
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W1EV2PWG25347",
+                         "year":  2023,
+                         "trim":  "Platinum",
+                         "mileage":  6691,
+                         "location":  "Rochester, MN",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-05",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797711781",
+                                            "price":  64350
+                                        }
+                                    ],
+                         "lowestPrice":  64350,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-05",
+                                                  "price":  64350
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W5L75RWG31626",
+                         "year":  2024,
+                         "trim":  "Lariat",
+                         "mileage":  17728,
+                         "location":  "Kent, WA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-05",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797850399",
+                                            "price":  61987
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/2fe1429a-3a30-4496-af53-8ae56a5b3be6/",
+                                            "price":  61987
+                                        }
+                                    ],
+                         "lowestPrice":  61987,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-05",
+                                                  "price":  61987
                                               }
                                           ]
                      }
