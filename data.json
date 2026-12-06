@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-05T20:12:04-05:00",
+    "lastUpdated":  "2026-12-06T02:11:35-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -2246,15 +2246,15 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795419099",
-                                            "price":  55837
+                                            "price":  54862
                                         },
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/3804ffdd-7d94-46b0-ad7c-e740e46429db/",
-                                            "price":  56560
+                                            "price":  55837
                                         }
                                     ],
-                         "lowestPrice":  55837,
+                         "lowestPrice":  54862,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -2264,6 +2264,10 @@
                                               {
                                                   "date":  "2026-11-30",
                                                   "price":  55837
+                                              },
+                                              {
+                                                  "date":  "2026-12-06",
+                                                  "price":  54862
                                               }
                                           ]
                      },
