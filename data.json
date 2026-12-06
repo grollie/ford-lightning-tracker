@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-05T14:11:18-05:00",
+    "lastUpdated":  "2026-12-05T20:12:04-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4017,10 +4017,10 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464803461",
-                                            "price":  57622
+                                            "price":  55622
                                         }
                                     ],
-                         "lowestPrice":  57622,
+                         "lowestPrice":  55622,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
@@ -4030,6 +4030,10 @@
                                               {
                                                   "date":  "2026-12-04",
                                                   "price":  57622
+                                              },
+                                              {
+                                                  "date":  "2026-12-05",
+                                                  "price":  55622
                                               }
                                           ]
                      },
@@ -5803,6 +5807,95 @@
                                               {
                                                   "date":  "2026-12-05",
                                                   "price":  64304
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W1EV1PWG26747",
+                         "year":  2023,
+                         "trim":  "Platinum",
+                         "mileage":  10421,
+                         "location":  "Pembroke Pines, FL",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-05",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797888231",
+                                            "price":  61044
+                                        }
+                                    ],
+                         "lowestPrice":  61044,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-05",
+                                                  "price":  61044
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LUXSWG15034",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  7992,
+                         "location":  "Costa Mesa, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-05",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797885349",
+                                            "price":  59999
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/466114557",
+                                            "price":  60084
+                                        }
+                                    ],
+                         "lowestPrice":  59999,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-05",
+                                                  "price":  59999
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LUXSWG22288",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  10360,
+                         "location":  "Omaha, NE",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-05",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/466111545",
+                                            "price":  58750
+                                        }
+                                    ],
+                         "lowestPrice":  58750,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-05",
+                                                  "price":  58750
                                               }
                                           ]
                      }
