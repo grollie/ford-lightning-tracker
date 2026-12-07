@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-07T08:10:21-05:00",
+    "lastUpdated":  "2026-12-07T14:11:38-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4858,8 +4858,8 @@
                                         },
                                         {
                                             "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/f216d39b-57cd-43ac-99d0-d83ad5e08c14/",
-                                            "price":  60899
+                                            "url":  "https://www.cars.com/vehicledetail/31cfac3c-3f9a-445b-9c4b-5476de67cd47/",
+                                            "price":  60814
                                         }
                                     ],
                          "lowestPrice":  60814,
@@ -5894,6 +5894,11 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466114557",
                                             "price":  60084
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/39c01cab-87be-4cfa-8ba6-2589afa19ee0/",
+                                            "price":  60084
                                         }
                                     ],
                          "lowestPrice":  59999,
@@ -5958,6 +5963,34 @@
                                               {
                                                   "date":  "2026-12-06",
                                                   "price":  62900
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W7L77RWG03371",
+                         "year":  2024,
+                         "trim":  "Platinum",
+                         "mileage":  7828,
+                         "location":  "Orange, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-07",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796235312",
+                                            "price":  69276
+                                        }
+                                    ],
+                         "lowestPrice":  69276,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-07",
+                                                  "price":  69276
                                               }
                                           ]
                      }
