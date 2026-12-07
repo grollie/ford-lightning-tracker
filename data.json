@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-06T14:10:34-05:00",
+    "lastUpdated":  "2026-12-06T20:12:11-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3020,7 +3020,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-12",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -3056,7 +3056,8 @@
                                                   "date":  "2026-12-01",
                                                   "price":  54993
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-06"
                      },
                      {
                          "id":  "1FT6W3L73SWG00806",
@@ -5920,6 +5921,34 @@
                                               {
                                                   "date":  "2026-12-05",
                                                   "price":  58750
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L73RWG16174",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  19631,
+                         "location":  "Seattle, WA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-06",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797497011",
+                                            "price":  62900
+                                        }
+                                    ],
+                         "lowestPrice":  62900,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-06",
+                                                  "price":  62900
                                               }
                                           ]
                      }
