@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-07T02:11:02-05:00",
+    "lastUpdated":  "2026-12-07T08:10:21-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1850,6 +1850,10 @@
                                               {
                                                   "date":  "2026-12-06",
                                                   "price":  53794
+                                              },
+                                              {
+                                                  "date":  "2026-12-07",
+                                                  "price":  53844
                                               }
                                           ],
                          "prices":  [
@@ -1861,11 +1865,11 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795171820",
-                                            "price":  53794
+                                            "price":  53894
                                         }
                                     ],
-                         "lowestPrice":  53794,
-                         "lowestSource":  "AutoTrader"
+                         "lowestPrice":  53844,
+                         "lowestSource":  "CarGurus"
                      },
                      {
                          "id":  "1FT6W3LU3SWG29650",
@@ -4395,6 +4399,11 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795632379",
+                                            "price":  69500
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/463627633",
                                             "price":  69500
                                         }
                                     ],
