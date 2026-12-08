@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-07T20:09:32-05:00",
+    "lastUpdated":  "2026-12-08T02:13:22-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -102,6 +102,10 @@
                                               {
                                                   "date":  "2026-10-30",
                                                   "price":  66222
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  65844
                                               }
                                           ],
                          "prices":  [
@@ -118,10 +122,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/791289951",
-                                            "price":  66222
+                                            "price":  65844
                                         }
                                     ],
-                         "lowestPrice":  66222,
+                         "lowestPrice":  65844,
                          "lowestSource":  "AutoTrader"
                      },
                      {
@@ -215,6 +219,10 @@
                                               {
                                                   "date":  "2026-10-30",
                                                   "price":  55822
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  55444
                                               }
                                           ],
                          "prices":  [
@@ -231,11 +239,11 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/793004318",
-                                            "price":  55822
+                                            "price":  55444
                                         }
                                     ],
-                         "lowestPrice":  55822,
-                         "lowestSource":  "Cars.com"
+                         "lowestPrice":  55444,
+                         "lowestSource":  "AutoTrader"
                      },
                      {
                          "id":  "1FT6W1EV6PWG11208",
@@ -645,13 +653,17 @@
                                               {
                                                   "date":  "2026-10-30",
                                                   "price":  68922
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  68544
                                               }
                                           ],
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/793671410",
-                                            "price":  68922
+                                            "price":  68544
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -659,7 +671,7 @@
                                             "price":  68922
                                         }
                                     ],
-                         "lowestPrice":  68922,
+                         "lowestPrice":  68544,
                          "lowestSource":  "AutoTrader"
                      },
                      {
@@ -784,6 +796,10 @@
                                               {
                                                   "date":  "2026-11-30",
                                                   "price":  45170
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  44995
                                               }
                                           ],
                          "prices":  [
@@ -795,7 +811,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/793705740",
-                                            "price":  45170
+                                            "price":  44995
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -803,7 +819,7 @@
                                             "price":  45170
                                         }
                                     ],
-                         "lowestPrice":  45170,
+                         "lowestPrice":  44995,
                          "lowestSource":  "AutoTrader"
                      },
                      {
@@ -1386,14 +1402,9 @@
                                           ],
                          "prices":  [
                                         {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/794378883",
-                                            "price":  53975
-                                        },
-                                        {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/462374951",
-                                            "price":  53977
+                                            "price":  53975
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -1662,6 +1673,10 @@
                                               {
                                                   "date":  "2026-10-29",
                                                   "price":  64981
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  64731
                                               }
                                           ],
                          "prices":  [
@@ -1673,7 +1688,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/794812771",
-                                            "price":  64981
+                                            "price":  64731
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -1681,8 +1696,8 @@
                                             "price":  64981
                                         }
                                     ],
-                         "lowestPrice":  64981,
-                         "lowestSource":  "Cars.com"
+                         "lowestPrice":  64731,
+                         "lowestSource":  "AutoTrader"
                      },
                      {
                          "id":  "1FT6W7L71RWG25883",
@@ -1948,26 +1963,30 @@
                                               {
                                                   "date":  "2026-12-03",
                                                   "price":  65387
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  65187
                                               }
                                           ],
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795202317",
-                                            "price":  65387
+                                            "price":  65187
                                         },
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/463210813",
-                                            "price":  66399
+                                            "price":  65587
                                         },
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/d19a7d1c-19c4-4d69-9664-4146adcc5576/",
-                                            "price":  66199
+                                            "price":  65387
                                         }
                                     ],
-                         "lowestPrice":  65387,
+                         "lowestPrice":  65187,
                          "lowestSource":  "AutoTrader"
                      },
                      {
@@ -2589,7 +2608,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795547217",
-                                            "price":  55993
+                                            "price":  54998
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -2599,10 +2618,10 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/93d299d9-2c58-4041-a942-fd552590982c/",
-                                            "price":  55888
+                                            "price":  54998
                                         }
                                     ],
-                         "lowestPrice":  55888,
+                         "lowestPrice":  54998,
                          "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
@@ -2620,6 +2639,10 @@
                                               {
                                                   "date":  "2026-11-30",
                                                   "price":  55888
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  54998
                                               }
                                           ]
                      },
@@ -3462,7 +3485,7 @@
                          "id":  "1FT6W3L71RWG05514",
                          "year":  2024,
                          "trim":  "Flash",
-                         "mileage":  14064,
+                         "mileage":  14111,
                          "location":  "Redlands, CA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -3474,7 +3497,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796233522",
-                                            "price":  55206
+                                            "price":  55084
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -3482,8 +3505,8 @@
                                             "price":  55121
                                         }
                                     ],
-                         "lowestPrice":  55121,
-                         "lowestSource":  "CarGurus",
+                         "lowestPrice":  55084,
+                         "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-16",
@@ -3492,6 +3515,10 @@
                                               {
                                                   "date":  "2026-11-19",
                                                   "price":  55121
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  55084
                                               }
                                           ]
                      },
@@ -3511,7 +3538,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796380100",
-                                            "price":  55608
+                                            "price":  55294
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -4170,7 +4197,7 @@
                          "id":  "1FTVW3LU7SWG31042",
                          "year":  2025,
                          "trim":  "Flash",
-                         "mileage":  9322,
+                         "mileage":  9357,
                          "location":  "Westbrook, ME",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4248,15 +4275,15 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796930253",
-                                            "price":  54547
+                                            "price":  53898
                                         },
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/24aa2d3b-2349-4e88-b98e-c5e214570d4b/",
-                                            "price":  54990
+                                            "price":  53898
                                         }
                                     ],
-                         "lowestPrice":  54547,
+                         "lowestPrice":  53898,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4270,6 +4297,10 @@
                                               {
                                                   "date":  "2026-12-04",
                                                   "price":  54547
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  53898
                                               }
                                           ]
                      },
@@ -4328,7 +4359,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796954284",
-                                            "price":  60987
+                                            "price":  60787
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -4341,12 +4372,16 @@
                                             "price":  60987
                                         }
                                     ],
-                         "lowestPrice":  60987,
+                         "lowestPrice":  60787,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-24",
                                                   "price":  60987
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  60787
                                               }
                                           ]
                      },
@@ -4468,7 +4503,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797004855",
-                                            "price":  62987
+                                            "price":  62787
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -4476,7 +4511,7 @@
                                             "price":  62987
                                         }
                                     ],
-                         "lowestPrice":  62987,
+                         "lowestPrice":  62787,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4490,6 +4525,10 @@
                                               {
                                                   "date":  "2026-12-01",
                                                   "price":  62987
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  62787
                                               }
                                           ]
                      },
@@ -4666,10 +4705,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797065035",
-                                            "price":  55993
+                                            "price":  54998
                                         }
                                     ],
-                         "lowestPrice":  55993,
+                         "lowestPrice":  54998,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4679,6 +4718,10 @@
                                               {
                                                   "date":  "2026-12-07",
                                                   "price":  55993
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  54998
                                               }
                                           ]
                      },
@@ -4778,15 +4821,15 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796786772",
-                                            "price":  56991
+                                            "price":  55342
                                         },
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/3c284e4f-abe1-44e8-9c2c-abcff0b00ceb/",
-                                            "price":  57163
+                                            "price":  55514
                                         }
                                     ],
-                         "lowestPrice":  56991,
+                         "lowestPrice":  55342,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4796,6 +4839,10 @@
                                               {
                                                   "date":  "2026-11-30",
                                                   "price":  56991
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  55342
                                               }
                                           ]
                      },
@@ -4815,7 +4862,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797163807",
-                                            "price":  60987
+                                            "price":  60787
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -4828,7 +4875,7 @@
                                             "price":  60987
                                         }
                                     ],
-                         "lowestPrice":  60987,
+                         "lowestPrice":  60787,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4838,6 +4885,10 @@
                                               {
                                                   "date":  "2026-12-01",
                                                   "price":  60987
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  60787
                                               }
                                           ]
                      },
@@ -4899,7 +4950,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796638583",
-                                            "price":  54802
+                                            "price":  54680
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -4907,12 +4958,16 @@
                                             "price":  54802
                                         }
                                     ],
-                         "lowestPrice":  54802,
+                         "lowestPrice":  54680,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-27",
                                                   "price":  54802
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  54680
                                               }
                                           ]
                      },
@@ -5097,7 +5152,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797718937",
-                                            "price":  54428
+                                            "price":  53980
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -5105,8 +5160,8 @@
                                             "price":  54378
                                         }
                                     ],
-                         "lowestPrice":  54378,
-                         "lowestSource":  "CarGurus",
+                         "lowestPrice":  53980,
+                         "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-30",
@@ -5115,6 +5170,10 @@
                                               {
                                                   "date":  "2026-12-03",
                                                   "price":  54378
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  53980
                                               }
                                           ]
                      },
@@ -5172,15 +5231,19 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797420385",
-                                            "price":  63987
+                                            "price":  63787
                                         }
                                     ],
-                         "lowestPrice":  63987,
-                         "lowestSource":  "Cars.com",
+                         "lowestPrice":  63787,
+                         "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-01",
                                                   "price":  63987
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  63787
                                               }
                                           ]
                      },
@@ -5393,7 +5456,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797560210",
-                                            "price":  66787
+                                            "price":  65988
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -5401,7 +5464,7 @@
                                             "price":  66787
                                         }
                                     ],
-                         "lowestPrice":  66787,
+                         "lowestPrice":  65988,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5415,6 +5478,10 @@
                                               {
                                                   "date":  "2026-12-03",
                                                   "price":  66787
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  65988
                                               }
                                           ]
                      },
@@ -5434,7 +5501,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797530703",
-                                            "price":  55990
+                                            "price":  54995
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -5500,7 +5567,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797420084",
-                                            "price":  55399
+                                            "price":  55000
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -5508,12 +5575,16 @@
                                             "price":  55399
                                         }
                                     ],
-                         "lowestPrice":  55399,
-                         "lowestSource":  "CarGurus",
+                         "lowestPrice":  55000,
+                         "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-02",
                                                   "price":  55399
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  55000
                                               }
                                           ]
                      },
@@ -5533,10 +5604,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797616582",
-                                            "price":  56706
+                                            "price":  56584
                                         }
                                     ],
-                         "lowestPrice":  56706,
+                         "lowestPrice":  56584,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5550,6 +5621,10 @@
                                               {
                                                   "date":  "2026-12-03",
                                                   "price":  56706
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  56584
                                               }
                                           ]
                      },
@@ -5801,7 +5876,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797850399",
-                                            "price":  61987
+                                            "price":  61787
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -5814,12 +5889,16 @@
                                             "price":  62187
                                         }
                                     ],
-                         "lowestPrice":  61987,
+                         "lowestPrice":  61787,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-05",
                                                   "price":  61987
+                                              },
+                                              {
+                                                  "date":  "2026-12-08",
+                                                  "price":  61787
                                               }
                                           ]
                      },
@@ -5911,6 +5990,11 @@
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/39c01cab-87be-4cfa-8ba6-2589afa19ee0/",
                                             "price":  60084
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/daae55ea-bf1a-451f-a075-23d2003d60d1/",
+                                            "price":  59999
                                         }
                                     ],
                          "lowestPrice":  59999,
