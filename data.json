@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-12T08:06:52-05:00",
+    "lastUpdated":  "2026-12-12T08:10:21-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -6480,15 +6480,20 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-08",
-                         "status":  "removed",
+                         "status":  "active",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466245523",
-                                            "price":  55698
+                                            "price":  57694
+                                        },
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798446104",
+                                            "price":  57694
                                         }
                                     ],
-                         "lowestPrice":  55698,
+                         "lowestPrice":  57694,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
@@ -6502,9 +6507,12 @@
                                               {
                                                   "date":  "2026-12-11",
                                                   "price":  55698
+                                              },
+                                              {
+                                                  "date":  "2026-12-12",
+                                                  "price":  57694
                                               }
-                                          ],
-                         "removedDate":  "2026-12-11"
+                                          ]
                      },
                      {
                          "id":  "1FT6W3L78SWG05418",
@@ -6851,7 +6859,7 @@
                          "year":  2023,
                          "trim":  "Platinum",
                          "mileage":  18075,
-                         "location":  "Los Angeles area, CA",
+                         "location":  "Santa Monica, CA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
                          "epaRangeMiles":  300,
@@ -6861,8 +6869,13 @@
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798441259",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798451697",
                                             "price":  58985
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/466669172",
+                                            "price":  59107
                                         }
                                     ],
                          "lowestPrice":  58985,
@@ -6871,6 +6884,39 @@
                                               {
                                                   "date":  "2026-12-12",
                                                   "price":  58985
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FTVW5L78RWG00950",
+                         "year":  2024,
+                         "trim":  "Lariat",
+                         "mileage":  17967,
+                         "location":  "Kailua, HI",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-12",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798445727",
+                                            "price":  64690
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/466675203",
+                                            "price":  64690
+                                        }
+                                    ],
+                         "lowestPrice":  64690,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-12",
+                                                  "price":  64690
                                               }
                                           ]
                      }
