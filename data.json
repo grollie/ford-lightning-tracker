@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-11T20:11:15-05:00",
+    "lastUpdated":  "2026-12-12T02:10:21-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3646,6 +3646,11 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464438483",
                                             "price":  54990
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/b8bf8044-2bcc-448e-b911-36b7f40a71d9/",
+                                            "price":  55294
                                         }
                                     ],
                          "lowestPrice":  54990,
@@ -6425,28 +6430,36 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-07",
-                         "status":  "removed",
+                         "status":  "active",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797971811",
-                                            "price":  53489
+                                            "price":  54989
                                         },
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466194688",
-                                            "price":  53661
+                                            "price":  55161
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/810d2bae-8c43-4cc2-904d-e8fab413f837/",
+                                            "price":  55111
                                         }
                                     ],
-                         "lowestPrice":  53489,
+                         "lowestPrice":  54989,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-07",
                                                   "price":  53489
+                                              },
+                                              {
+                                                  "date":  "2026-12-12",
+                                                  "price":  54989
                                               }
-                                          ],
-                         "removedDate":  "2026-12-08"
+                                          ]
                      },
                      {
                          "id":  "1FTVW3LU0SWG10288",
@@ -6822,6 +6835,34 @@
                                               {
                                                   "date":  "2026-12-11",
                                                   "price":  65176
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W1EV3PWG28581",
+                         "year":  2023,
+                         "trim":  "Platinum",
+                         "mileage":  18075,
+                         "location":  "Los Angeles area, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-12",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798441259",
+                                            "price":  58985
+                                        }
+                                    ],
+                         "lowestPrice":  58985,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-12",
+                                                  "price":  58985
                                               }
                                           ]
                      }
