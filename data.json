@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-11T20:07:32-05:00",
+    "lastUpdated":  "2026-12-11T20:11:15-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3628,7 +3628,7 @@
                          "id":  "1FT6W3L71RWG25309",
                          "year":  2024,
                          "trim":  "Flash",
-                         "mileage":  6264,
+                         "mileage":  6265,
                          "location":  "Westland, MI",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4148,23 +4148,13 @@
                          "status":  "active",
                          "prices":  [
                                         {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796742259",
-                                            "price":  54438
-                                        },
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/464853881",
-                                            "price":  56438
-                                        },
-                                        {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/727ad94c-c521-4d3b-8bcf-a9ef53add766/",
                                             "price":  54438
                                         }
                                     ],
                          "lowestPrice":  54438,
-                         "lowestSource":  "AutoTrader",
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-20",
@@ -4522,7 +4512,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465049185",
-                                            "price":  61187
+                                            "price":  62187
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -4530,8 +4520,8 @@
                                             "price":  61987
                                         }
                                     ],
-                         "lowestPrice":  61187,
-                         "lowestSource":  "CarGurus",
+                         "lowestPrice":  61987,
+                         "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-24",
@@ -4548,6 +4538,10 @@
                                               {
                                                   "date":  "2026-12-11",
                                                   "price":  61187
+                                              },
+                                              {
+                                                  "date":  "2026-12-11",
+                                                  "price":  61987
                                               }
                                           ]
                      },
@@ -5338,7 +5332,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465523509",
-                                            "price":  59900
+                                            "price":  59901
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -5351,12 +5345,16 @@
                                             "price":  59901
                                         }
                                     ],
-                         "lowestPrice":  59900,
+                         "lowestPrice":  59901,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-30",
                                                   "price":  59900
+                                              },
+                                              {
+                                                  "date":  "2026-12-11",
+                                                  "price":  59901
                                               }
                                           ]
                      },
@@ -5763,15 +5761,19 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465676099",
-                                            "price":  54995
+                                            "price":  54705
                                         }
                                     ],
-                         "lowestPrice":  54995,
+                         "lowestPrice":  54705,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-02",
                                                   "price":  54995
+                                              },
+                                              {
+                                                  "date":  "2026-12-11",
+                                                  "price":  54705
                                               }
                                           ]
                      },
@@ -6457,7 +6459,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-08",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -6480,7 +6482,8 @@
                                                   "date":  "2026-12-11",
                                                   "price":  55698
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-11"
                      },
                      {
                          "id":  "1FT6W3L78SWG05418",
