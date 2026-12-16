@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-16T08:50:47-05:00",
+    "lastUpdated":  "2026-12-16T14:10:06-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -946,7 +946,7 @@
                          "id":  "1FT6W7L7XRWG16907",
                          "year":  2024,
                          "trim":  "Platinum",
-                         "mileage":  17707,
+                         "mileage":  17708,
                          "location":  "Miami, FL",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4032,7 +4032,7 @@
                          "id":  "1FT6W3L78RWG03338",
                          "year":  2024,
                          "trim":  "Flash",
-                         "mileage":  19647,
+                         "mileage":  19996,
                          "location":  "Auburn, WA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4049,10 +4049,10 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464300679",
-                                            "price":  58462
+                                            "price":  60195
                                         }
                                     ],
-                         "lowestPrice":  58462,
+                         "lowestPrice":  60195,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
@@ -4078,6 +4078,10 @@
                                               {
                                                   "date":  "2026-12-16",
                                                   "price":  58462
+                                              },
+                                              {
+                                                  "date":  "2026-12-16",
+                                                  "price":  60195
                                               }
                                           ]
                      },
@@ -6540,7 +6544,7 @@
                          "id":  "1FTVW1EV8PWG59756",
                          "year":  2023,
                          "trim":  "Lariat",
-                         "mileage":  16493,
+                         "mileage":  16498,
                          "location":  "Troutdale, OR",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
