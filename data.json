@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-17T02:09:59-05:00",
+    "lastUpdated":  "2026-12-17T02:10:15-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1294,95 +1294,6 @@
                          "removedDate":  "2026-12-04"
                      },
                      {
-                         "id":  "1FT6W3LUXSWG27796",
-                         "year":  2025,
-                         "trim":  "Flash",
-                         "mileage":  9503,
-                         "location":  "Gaithersburg, MD",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-10-28",
-                         "status":  "removed",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-10-28",
-                                                  "price":  56793
-                                              },
-                                              {
-                                                  "date":  "2026-11-11",
-                                                  "price":  55995
-                                              },
-                                              {
-                                                  "date":  "2026-11-12",
-                                                  "price":  55497
-                                              }
-                                          ],
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/462733031",
-                                            "price":  56295
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/00d5aad1-3626-4f02-a3c3-4c870492eca5/",
-                                            "price":  56793
-                                        },
-                                        {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795922062",
-                                            "price":  55497
-                                        }
-                                    ],
-                         "lowestPrice":  55497,
-                         "lowestSource":  "AutoTrader",
-                         "removedDate":  "2026-11-16"
-                     },
-                     {
-                         "id":  "1FT6W7L75RWG28799",
-                         "year":  2024,
-                         "trim":  "Platinum",
-                         "mileage":  12275,
-                         "location":  "Wake Forest, NC",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  300,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-10-29",
-                         "status":  "removed",
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/462826126",
-                                            "price":  66706
-                                        },
-                                        {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795922102",
-                                            "price":  65807
-                                        }
-                                    ],
-                         "lowestPrice":  65807,
-                         "lowestSource":  "AutoTrader",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-10-29",
-                                                  "price":  67230
-                                              },
-                                              {
-                                                  "date":  "2026-11-11",
-                                                  "price":  66331
-                                              },
-                                              {
-                                                  "date":  "2026-11-12",
-                                                  "price":  65807
-                                              }
-                                          ],
-                         "removedDate":  "2026-11-16"
-                     },
-                     {
                          "id":  "1FT6W3LU3SWG12766",
                          "year":  2025,
                          "trim":  "Flash",
@@ -1414,52 +1325,6 @@
                                     ],
                          "lowestPrice":  54290,
                          "lowestSource":  "CarGurus"
-                     },
-                     {
-                         "id":  "1FT6W3L7XRWG03082",
-                         "year":  2024,
-                         "trim":  "Flash",
-                         "mileage":  14423,
-                         "location":  "Riverside, CA",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-10-29",
-                         "status":  "removed",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-10-29",
-                                                  "price":  55310
-                                              },
-                                              {
-                                                  "date":  "2026-10-30",
-                                                  "price":  55432
-                                              },
-                                              {
-                                                  "date":  "2026-10-31",
-                                                  "price":  55310
-                                              },
-                                              {
-                                                  "date":  "2026-11-02",
-                                                  "price":  55432
-                                              }
-                                          ],
-                         "prices":  [
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/de2ce5e9-6cca-421e-8fc4-4e5fb230c5e1/",
-                                            "price":  55432
-                                        },
-                                        {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/794866568",
-                                            "price":  55432
-                                        }
-                                    ],
-                         "lowestPrice":  55432,
-                         "lowestSource":  "Cars.com",
-                         "removedDate":  "2026-11-16"
                      },
                      {
                          "id":  "1FT6W1EV0PWG07168",
@@ -4052,7 +3917,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-22",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -4095,7 +3960,8 @@
                                                   "date":  "2026-12-16",
                                                   "price":  60198
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-17"
                      },
                      {
                          "id":  "1FTVW3LU7SWG31042",
