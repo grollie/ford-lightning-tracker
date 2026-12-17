@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-17T08:09:40-05:00",
+    "lastUpdated":  "2026-12-17T14:09:53-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3766,11 +3766,6 @@
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/727ad94c-c521-4d3b-8bcf-a9ef53add766/",
                                             "price":  54438
-                                        },
-                                        {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796742259",
-                                            "price":  54438
                                         }
                                     ],
                          "lowestPrice":  54438,
@@ -3802,10 +3797,10 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464803461",
-                                            "price":  57622
+                                            "price":  55072
                                         }
                                     ],
-                         "lowestPrice":  57622,
+                         "lowestPrice":  55072,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
@@ -3823,6 +3818,10 @@
                                               {
                                                   "date":  "2026-12-11",
                                                   "price":  57622
+                                              },
+                                              {
+                                                  "date":  "2026-12-17",
+                                                  "price":  55072
                                               }
                                           ]
                      },
@@ -4616,7 +4615,7 @@
                          "id":  "1FT6W1EV1PWG17241",
                          "year":  2023,
                          "trim":  "Platinum",
-                         "mileage":  16279,
+                         "mileage":  16289,
                          "location":  "Buena Park, CA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4628,7 +4627,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797062532",
-                                            "price":  64322
+                                            "price":  61522
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -4636,7 +4635,7 @@
                                             "price":  65122
                                         }
                                     ],
-                         "lowestPrice":  64322,
+                         "lowestPrice":  61522,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4650,6 +4649,10 @@
                                               {
                                                   "date":  "2026-12-08",
                                                   "price":  64322
+                                              },
+                                              {
+                                                  "date":  "2026-12-17",
+                                                  "price":  61522
                                               }
                                           ]
                      },
@@ -5968,7 +5971,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797888231",
-                                            "price":  61044
+                                            "price":  60584
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -5976,12 +5979,16 @@
                                             "price":  61044
                                         }
                                     ],
-                         "lowestPrice":  61044,
+                         "lowestPrice":  60584,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-05",
                                                   "price":  61044
+                                              },
+                                              {
+                                                  "date":  "2026-12-17",
+                                                  "price":  60584
                                               }
                                           ]
                      },
@@ -6761,7 +6768,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798484558",
-                                            "price":  59988
+                                            "price":  59368
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -6774,12 +6781,16 @@
                                             "price":  59988
                                         }
                                     ],
-                         "lowestPrice":  59988,
+                         "lowestPrice":  59368,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-16",
                                                   "price":  59988
+                                              },
+                                              {
+                                                  "date":  "2026-12-17",
+                                                  "price":  59368
                                               }
                                           ]
                      },
@@ -6936,20 +6947,24 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798800624",
-                                            "price":  60762
+                                            "price":  61161
                                         },
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467021406",
-                                            "price":  61161
+                                            "price":  61560
                                         }
                                     ],
-                         "lowestPrice":  60762,
+                         "lowestPrice":  61161,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-17",
                                                   "price":  60762
+                                              },
+                                              {
+                                                  "date":  "2026-12-17",
+                                                  "price":  61161
                                               }
                                           ]
                      }
