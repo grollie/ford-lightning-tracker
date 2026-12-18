@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-18T08:09:42-05:00",
+    "lastUpdated":  "2026-12-18T14:09:18-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3726,16 +3726,21 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-20",
-                         "status":  "removed",
+                         "status":  "active",
                          "prices":  [
                                         {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/727ad94c-c521-4d3b-8bcf-a9ef53add766/",
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796742259",
+                                            "price":  54438
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/464853881",
                                             "price":  54438
                                         }
                                     ],
                          "lowestPrice":  54438,
-                         "lowestSource":  "Cars.com",
+                         "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-20",
@@ -3745,8 +3750,7 @@
                                                   "date":  "2026-12-11",
                                                   "price":  54438
                                               }
-                                          ],
-                         "removedDate":  "2026-12-18"
+                                          ]
                      },
                      {
                          "id":  "1FT6W3L75RWG25247",
@@ -5432,7 +5436,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-02",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -5451,7 +5455,8 @@
                                                   "date":  "2026-12-11",
                                                   "price":  54705
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-18"
                      },
                      {
                          "id":  "1FT6W1EVXPWG13690",
