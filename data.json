@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-18T20:12:21-05:00",
+    "lastUpdated":  "2026-12-19T02:09:47-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -2280,12 +2280,12 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795838075",
-                                            "price":  54103
+                                            "price":  53922
                                         },
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/ae510ee5-c024-42e2-a903-277c6820214a/",
-                                            "price":  54171
+                                            "price":  54103
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -2293,7 +2293,7 @@
                                             "price":  54103
                                         }
                                     ],
-                         "lowestPrice":  54103,
+                         "lowestPrice":  53922,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -2363,6 +2363,10 @@
                                               {
                                                   "date":  "2026-12-17",
                                                   "price":  54103
+                                              },
+                                              {
+                                                  "date":  "2026-12-19",
+                                                  "price":  53922
                                               }
                                           ]
                      },
@@ -3233,35 +3237,6 @@
                                               }
                                           ],
                          "removedDate":  "2026-12-16"
-                     },
-                     {
-                         "id":  "1FTVW3L76RWG02863",
-                         "year":  2024,
-                         "trim":  "Flash",
-                         "mileage":  3096,
-                         "location":  "Fredericksburg, TX",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-17",
-                         "status":  "removed",
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/464469230",
-                                            "price":  54995
-                                        }
-                                    ],
-                         "lowestPrice":  54995,
-                         "lowestSource":  "CarGurus",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-17",
-                                                  "price":  54995
-                                              }
-                                          ],
-                         "removedDate":  "2026-11-18"
                      },
                      {
                          "id":  "1FTVW3L74RWG05177",
@@ -7134,6 +7109,34 @@
                                               {
                                                   "date":  "2026-12-18",
                                                   "price":  62891
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FTVW3L70RWG21859",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  18571,
+                         "location":  "Summerville, SC",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-19",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799002852",
+                                            "price":  52639
+                                        }
+                                    ],
+                         "lowestPrice":  52639,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-19",
+                                                  "price":  52639
                                               }
                                           ]
                      }
