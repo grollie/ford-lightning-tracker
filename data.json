@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-19T14:07:07-05:00",
+    "lastUpdated":  "2026-12-19T14:09:38-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3743,7 +3743,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-21",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -3774,7 +3774,8 @@
                                                   "date":  "2026-12-17",
                                                   "price":  55072
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-19"
                      },
                      {
                          "id":  "1FT6W3L70SWG01783",
@@ -4204,7 +4205,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/bb99a125-e932-4032-86ee-5fbad8b6a8d0/",
-                                            "price":  69000
+                                            "price":  68500
                                         },
                                         {
                                             "source":  "AutoTrader",
@@ -5458,7 +5459,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-02",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -5477,7 +5478,8 @@
                                                   "date":  "2026-12-16",
                                                   "price":  60794
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-19"
                      },
                      {
                          "id":  "1FT6W1EV7NWG08668",
