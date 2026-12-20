@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-20T02:09:25-05:00",
+    "lastUpdated":  "2026-12-20T08:07:48-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4220,10 +4220,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797031010",
-                                            "price":  59777
+                                            "price":  58500
                                         }
                                     ],
-                         "lowestPrice":  59777,
+                         "lowestPrice":  58500,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4233,6 +4233,10 @@
                                               {
                                                   "date":  "2026-12-18",
                                                   "price":  59777
+                                              },
+                                              {
+                                                  "date":  "2026-12-20",
+                                                  "price":  58500
                                               }
                                           ]
                      },
@@ -4472,10 +4476,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797065035",
-                                            "price":  55493
+                                            "price":  55993
                                         }
                                     ],
-                         "lowestPrice":  55493,
+                         "lowestPrice":  55993,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4497,6 +4501,10 @@
                                               {
                                                   "date":  "2026-12-16",
                                                   "price":  55493
+                                              },
+                                              {
+                                                  "date":  "2026-12-20",
+                                                  "price":  55993
                                               }
                                           ]
                      },
