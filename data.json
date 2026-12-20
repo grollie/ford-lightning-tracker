@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-19T20:07:39-05:00",
+    "lastUpdated":  "2026-12-19T20:09:30-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -2182,7 +2182,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/463576155",
-                                            "price":  56883
+                                            "price":  52993
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -2280,7 +2280,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-10",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -2373,7 +2373,8 @@
                                                   "date":  "2026-12-19",
                                                   "price":  53922
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-19"
                      },
                      {
                          "id":  "1FT6W3LU9SWG18684",
@@ -7054,7 +7055,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467223447",
-                                            "price":  58792
+                                            "price":  57468
                                         }
                                     ],
                          "lowestPrice":  57468,
