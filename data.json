@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-20T14:07:59-05:00",
+    "lastUpdated":  "2026-12-20T14:10:35-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4162,7 +4162,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/463627633",
-                                            "price":  69000
+                                            "price":  68500
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -7228,6 +7228,39 @@
                                               {
                                                   "date":  "2026-12-20",
                                                   "price":  52221
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU9SWG13842",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  7934,
+                         "location":  "Gladstone, OR",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-20",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799102326",
+                                            "price":  60974
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/f68e45a3-56db-49be-8e44-3aedb4f616ec/",
+                                            "price":  60974
+                                        }
+                                    ],
+                         "lowestPrice":  60974,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-20",
+                                                  "price":  60974
                                               }
                                           ]
                      }
