@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-20T08:07:48-05:00",
+    "lastUpdated":  "2026-12-20T08:10:17-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -7168,6 +7168,62 @@
                                               {
                                                   "date":  "2026-12-19",
                                                   "price":  59981
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L79RWG16499",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  13422,
+                         "location":  "North Canton, OH",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-20",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799071986",
+                                            "price":  53708
+                                        }
+                                    ],
+                         "lowestPrice":  53708,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-20",
+                                                  "price":  53708
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L78RWG28997",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  18019,
+                         "location":  "Sellersburg, IN",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-20",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467353890",
+                                            "price":  52221
+                                        }
+                                    ],
+                         "lowestPrice":  52221,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-20",
+                                                  "price":  52221
                                               }
                                           ]
                      }
