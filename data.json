@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-19T20:09:30-05:00",
+    "lastUpdated":  "2026-12-20T02:09:25-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1712,49 +1712,6 @@
                                               }
                                           ],
                          "removedDate":  "2026-11-21"
-                     },
-                     {
-                         "id":  "1FT6W3LU4SWG12758",
-                         "year":  2025,
-                         "trim":  "Flash",
-                         "mileage":  15439,
-                         "location":  "Broken Arrow, OK",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-03",
-                         "status":  "removed",
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/463304740",
-                                            "price":  55000
-                                        },
-                                        {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795324277",
-                                            "price":  54579
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/0a4a42b0-789b-4f74-af6b-fdb82036c591/",
-                                            "price":  55000
-                                        }
-                                    ],
-                         "lowestPrice":  54579,
-                         "lowestSource":  "AutoTrader",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-03",
-                                                  "price":  55000
-                                              },
-                                              {
-                                                  "date":  "2026-11-17",
-                                                  "price":  54579
-                                              }
-                                          ],
-                         "removedDate":  "2026-11-19"
                      },
                      {
                          "id":  "1FT6W7L73SWG18181",
@@ -5458,21 +5415,21 @@
                          "year":  2023,
                          "trim":  "Platinum",
                          "mileage":  18864,
-                         "location":  "Fuquay Varina, NC",
+                         "location":  "Apex, NC",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-02",
-                         "status":  "removed",
+                         "status":  "active",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796095483",
-                                            "price":  60794
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799066478",
+                                            "price":  62372
                                         }
                                     ],
-                         "lowestPrice":  60794,
+                         "lowestPrice":  62372,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5482,9 +5439,12 @@
                                               {
                                                   "date":  "2026-12-16",
                                                   "price":  60794
+                                              },
+                                              {
+                                                  "date":  "2026-12-20",
+                                                  "price":  62372
                                               }
-                                          ],
-                         "removedDate":  "2026-12-19"
+                                          ]
                      },
                      {
                          "id":  "1FT6W1EV7NWG08668",
@@ -7153,6 +7113,11 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467286708",
+                                            "price":  52639
+                                        },
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799045908",
                                             "price":  52639
                                         }
                                     ],
