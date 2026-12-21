@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-20T20:08:43-05:00",
+    "lastUpdated":  "2026-12-21T02:08:41-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -135,35 +135,6 @@
                                     ],
                          "lowestPrice":  65528,
                          "lowestSource":  "AutoTrader"
-                     },
-                     {
-                         "id":  "1FT6W5L77RWG21261",
-                         "year":  2024,
-                         "trim":  "Lariat",
-                         "mileage":  13599,
-                         "location":  "Girard, PA",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-09-28",
-                         "status":  "removed",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-09-28",
-                                                  "price":  57489
-                                              }
-                                          ],
-                         "prices":  [
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/a84ff20b-9333-4bbe-9cb0-a750edbbcd0c/",
-                                            "price":  57489
-                                        }
-                                    ],
-                         "lowestPrice":  57489,
-                         "lowestSource":  "Cars.com",
-                         "removedDate":  "2026-11-20"
                      },
                      {
                          "id":  "1FTVW3L7XSWG02399",
@@ -761,52 +732,6 @@
                          "removedDate":  "2026-11-30"
                      },
                      {
-                         "id":  "1FTVW3L77RWG20675",
-                         "year":  2024,
-                         "trim":  "Flash",
-                         "mileage":  15711,
-                         "location":  "North Charleston, SC",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-10-28",
-                         "status":  "removed",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-10-28",
-                                                  "price":  50536
-                                              },
-                                              {
-                                                  "date":  "2026-11-03",
-                                                  "price":  50097
-                                              },
-                                              {
-                                                  "date":  "2026-11-13",
-                                                  "price":  49844
-                                              },
-                                              {
-                                                  "date":  "2026-11-18",
-                                                  "price":  49845
-                                              }
-                                          ],
-                         "prices":  [
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/231cff2f-e604-4773-afd6-5dabc3557675/",
-                                            "price":  50097
-                                        },
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/462512025",
-                                            "price":  49845
-                                        }
-                                    ],
-                         "lowestPrice":  49845,
-                         "lowestSource":  "CarGurus",
-                         "removedDate":  "2026-11-20"
-                     },
-                     {
                          "id":  "1FTVW3LU2SWG10471",
                          "year":  2025,
                          "trim":  "Flash",
@@ -1334,90 +1259,6 @@
                          "lowestPrice":  64981,
                          "lowestSource":  "AutoTrader",
                          "removedDate":  "2026-12-16"
-                     },
-                     {
-                         "id":  "1FT6W7L71RWG25883",
-                         "year":  2024,
-                         "trim":  "Platinum",
-                         "mileage":  18137,
-                         "location":  "Jacksonville, FL",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  300,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-10-31",
-                         "status":  "removed",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-10-31",
-                                                  "price":  65468
-                                              },
-                                              {
-                                                  "date":  "2026-11-01",
-                                                  "price":  64097
-                                              },
-                                              {
-                                                  "date":  "2026-11-07",
-                                                  "price":  63972
-                                              },
-                                              {
-                                                  "date":  "2026-11-15",
-                                                  "price":  63597
-                                              }
-                                          ],
-                         "prices":  [
-                                        {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795032917",
-                                            "price":  63597
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/f0fe447c-abd9-4e44-9a34-78eb51ee8f8e/",
-                                            "price":  63972
-                                        }
-                                    ],
-                         "lowestPrice":  63597,
-                         "lowestSource":  "AutoTrader",
-                         "removedDate":  "2026-11-20"
-                     },
-                     {
-                         "id":  "1FT6W1EV8PWG53900",
-                         "year":  2023,
-                         "trim":  "Platinum",
-                         "mileage":  13271,
-                         "location":  "Austin, TX",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  300,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-10-31",
-                         "status":  "removed",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-10-31",
-                                                  "price":  62202
-                                              },
-                                              {
-                                                  "date":  "2026-11-17",
-                                                  "price":  61841
-                                              }
-                                          ],
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/463133425",
-                                            "price":  61841
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/900d1b30-8706-4347-8ab8-56cdd0facaa8/",
-                                            "price":  62202
-                                        }
-                                    ],
-                         "lowestPrice":  61841,
-                         "lowestSource":  "CarGurus",
-                         "removedDate":  "2026-11-20"
                      },
                      {
                          "id":  "1FT6W3L72RWG05523",
@@ -2007,73 +1848,6 @@
                                               }
                                           ],
                          "removedDate":  "2026-12-03"
-                     },
-                     {
-                         "id":  "1FT6W7L7XRWG11576",
-                         "year":  2024,
-                         "trim":  "Platinum",
-                         "mileage":  10445,
-                         "location":  "Miami, FL",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  300,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-08",
-                         "status":  "removed",
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/463693309",
-                                            "price":  64088
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/93ae2362-5f5f-4dd8-bcaa-43514e0a561c/",
-                                            "price":  64088
-                                        }
-                                    ],
-                         "lowestPrice":  64088,
-                         "lowestSource":  "CarGurus",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-08",
-                                                  "price":  64088
-                                              }
-                                          ],
-                         "removedDate":  "2026-11-20"
-                     },
-                     {
-                         "id":  "1FT6W1EV2PWG29267",
-                         "year":  2023,
-                         "trim":  "Platinum",
-                         "mileage":  13125,
-                         "location":  "Walnut Creek, CA",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  300,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-08",
-                         "status":  "removed",
-                         "prices":  [
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/8eaa662b-2232-4f02-bd83-7e8b7d262ab6/",
-                                            "price":  62991
-                                        }
-                                    ],
-                         "lowestPrice":  62991,
-                         "lowestSource":  "Cars.com",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-08",
-                                                  "price":  62811
-                                              },
-                                              {
-                                                  "date":  "2026-11-17",
-                                                  "price":  62991
-                                              }
-                                          ],
-                         "removedDate":  "2026-11-20"
                      },
                      {
                          "id":  "1FT6W3LU5SWG08086",
@@ -2925,35 +2699,6 @@
                          "removedDate":  "2026-12-02"
                      },
                      {
-                         "id":  "1FT6W5L75SWG08921",
-                         "year":  2025,
-                         "trim":  "Lariat",
-                         "mileage":  3630,
-                         "location":  "Maumee, OH",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-13",
-                         "status":  "removed",
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/464222359",
-                                            "price":  64198
-                                        }
-                                    ],
-                         "lowestPrice":  64198,
-                         "lowestSource":  "CarGurus",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-13",
-                                                  "price":  64198
-                                              }
-                                          ],
-                         "removedDate":  "2026-11-20"
-                     },
-                     {
                          "id":  "1FTVW3L7XRWG20105",
                          "year":  2024,
                          "trim":  "Flash",
@@ -3326,35 +3071,6 @@
                                               }
                                           ],
                          "removedDate":  "2026-11-25"
-                     },
-                     {
-                         "id":  "1FT6W3L7XRWG22179",
-                         "year":  2024,
-                         "trim":  "Flash",
-                         "mileage":  5,
-                         "location":  "Littleton, CO",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-19",
-                         "status":  "removed",
-                         "prices":  [
-                                        {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796332440",
-                                            "price":  49406
-                                        }
-                                    ],
-                         "lowestPrice":  49406,
-                         "lowestSource":  "AutoTrader",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-19",
-                                                  "price":  49406
-                                              }
-                                          ],
-                         "removedDate":  "2026-11-20"
                      },
                      {
                          "id":  "1FT6W7L77RWG05816",
@@ -7220,6 +6936,11 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467353890",
                                             "price":  52221
+                                        },
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799133220",
+                                            "price":  52332
                                         }
                                     ],
                          "lowestPrice":  52221,
