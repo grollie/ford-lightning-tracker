@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-20T14:10:35-05:00",
+    "lastUpdated":  "2026-12-20T20:08:43-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -7261,6 +7261,39 @@
                                               {
                                                   "date":  "2026-12-20",
                                                   "price":  60974
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W5L72SWG05071",
+                         "year":  2025,
+                         "trim":  "Lariat",
+                         "mileage":  5942,
+                         "location":  "Knoxville, TN",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-20",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467383340",
+                                            "price":  65998
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/618b8d09-bd86-4ab0-b98d-453d14a7164b/",
+                                            "price":  65998
+                                        }
+                                    ],
+                         "lowestPrice":  65998,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-20",
+                                                  "price":  65998
                                               }
                                           ]
                      }
