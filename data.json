@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-21T02:08:41-05:00",
+    "lastUpdated":  "2026-12-21T08:10:17-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -7015,6 +7015,39 @@
                                               {
                                                   "date":  "2026-12-20",
                                                   "price":  65998
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU3SWG08989",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  15426,
+                         "location":  "Rifle, CO",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-21",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799034971",
+                                            "price":  57300
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467288822",
+                                            "price":  56901
+                                        }
+                                    ],
+                         "lowestPrice":  56901,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-21",
+                                                  "price":  56901
                                               }
                                           ]
                      }
