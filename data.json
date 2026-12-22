@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-22T08:09:55-05:00",
+    "lastUpdated":  "2026-12-22T14:10:06-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3244,15 +3244,15 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464784608",
-                                            "price":  65408
+                                            "price":  64408
                                         },
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796910585",
-                                            "price":  64995
+                                            "price":  63995
                                         }
                                     ],
-                         "lowestPrice":  64995,
+                         "lowestPrice":  63995,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -3262,6 +3262,10 @@
                                               {
                                                   "date":  "2026-11-23",
                                                   "price":  64995
+                                              },
+                                              {
+                                                  "date":  "2026-12-22",
+                                                  "price":  63995
                                               }
                                           ]
                      },
@@ -5319,7 +5323,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-03",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -5339,7 +5343,8 @@
                                                   "date":  "2026-12-03",
                                                   "price":  56991
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-22"
                      },
                      {
                          "id":  "1FT6W5L75SWG15030",
@@ -6456,7 +6461,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798484558",
-                                            "price":  58988
+                                            "price":  59988
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -6466,11 +6471,11 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466719265",
-                                            "price":  59988
+                                            "price":  58988
                                         }
                                     ],
                          "lowestPrice":  58988,
-                         "lowestSource":  "AutoTrader",
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-16",
@@ -6984,7 +6989,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-20",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -7004,7 +7009,8 @@
                                                   "date":  "2026-12-20",
                                                   "price":  65998
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-22"
                      },
                      {
                          "id":  "1FT6W3LU3SWG08989",
@@ -7136,15 +7142,57 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467421591",
-                                            "price":  59112
+                                            "price":  57112
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/c50e02a3-3e28-4cfc-bae2-00a335786f6a/",
+                                            "price":  57112
                                         }
                                     ],
-                         "lowestPrice":  59112,
-                         "lowestSource":  "AutoTrader",
+                         "lowestPrice":  57112,
+                         "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-22",
                                                   "price":  59112
+                                              },
+                                              {
+                                                  "date":  "2026-12-22",
+                                                  "price":  57112
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU1SWG25225",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  10300,
+                         "location":  "Brownsburg, IN",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-22",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799230857",
+                                            "price":  56000
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467479993",
+                                            "price":  56239
+                                        }
+                                    ],
+                         "lowestPrice":  56000,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-22",
+                                                  "price":  56000
                                               }
                                           ]
                      }
