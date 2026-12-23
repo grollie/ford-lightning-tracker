@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-23T02:09:42-05:00",
+    "lastUpdated":  "2026-12-23T08:10:26-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4428,11 +4428,11 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-30",
-                         "status":  "removed",
+                         "status":  "active",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797358030",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799305327",
                                             "price":  52950
                                         }
                                     ],
@@ -4443,8 +4443,7 @@
                                                   "date":  "2026-11-30",
                                                   "price":  52950
                                               }
-                                          ],
-                         "removedDate":  "2026-12-11"
+                                          ]
                      },
                      {
                          "id":  "1FT6W3L70RWG27830",
@@ -5211,24 +5210,19 @@
                          "id":  "1FT6W3LU7SWG24287",
                          "year":  2025,
                          "trim":  "Flash",
-                         "mileage":  14481,
-                         "location":  "San Diego, CA",
+                         "mileage":  14998,
+                         "location":  "Cerritos, CA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-03",
-                         "status":  "removed",
+                         "status":  "active",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797684592",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797604577",
                                             "price":  56991
-                                        },
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/465739429",
-                                            "price":  57113
                                         }
                                     ],
                          "lowestPrice":  56991,
@@ -5238,8 +5232,7 @@
                                                   "date":  "2026-12-03",
                                                   "price":  56991
                                               }
-                                          ],
-                         "removedDate":  "2026-12-22"
+                                          ]
                      },
                      {
                          "id":  "1FT6W5L75SWG15030",
@@ -7121,6 +7114,11 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799279999",
+                                            "price":  55073
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467581802",
                                             "price":  55073
                                         }
                                     ],
