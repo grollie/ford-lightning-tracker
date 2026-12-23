@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-22T20:06:45-05:00",
+    "lastUpdated":  "2026-12-22T20:10:11-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4568,7 +4568,7 @@
                          "id":  "1FT6W3L70RWG27830",
                          "year":  2024,
                          "trim":  "Flash",
-                         "mileage":  8098,
+                         "mileage":  8102,
                          "location":  "Fort Worth, TX",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -4585,7 +4585,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465156116",
-                                            "price":  52941
+                                            "price":  53050
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -4882,7 +4882,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-02",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -4915,7 +4915,8 @@
                                                   "date":  "2026-12-17",
                                                   "price":  60342
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-22"
                      },
                      {
                          "id":  "1FT6W3LU2SWG14170",
@@ -6731,7 +6732,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467223447",
-                                            "price":  57468
+                                            "price":  56639
                                         }
                                     ],
                          "lowestPrice":  56639,
