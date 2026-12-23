@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-23T02:07:14-05:00",
+    "lastUpdated":  "2026-12-23T02:09:42-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -533,57 +533,6 @@
                                     ],
                          "lowestPrice":  68328,
                          "lowestSource":  "AutoTrader"
-                     },
-                     {
-                         "id":  "1FT6W5L7XRWG31170",
-                         "year":  2024,
-                         "trim":  "Lariat",
-                         "mileage":  8146,
-                         "location":  "Norwood, MA",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-10-18",
-                         "status":  "removed",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-10-18",
-                                                  "price":  61495
-                                              },
-                                              {
-                                                  "date":  "2026-11-06",
-                                                  "price":  60995
-                                              },
-                                              {
-                                                  "date":  "2026-11-11",
-                                                  "price":  60495
-                                              },
-                                              {
-                                                  "date":  "2026-11-17",
-                                                  "price":  60295
-                                              }
-                                          ],
-                         "prices":  [
-                                        {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/793849250",
-                                            "price":  60295
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/0d0fea35-dca2-4e87-bf7d-15850f4253f9/",
-                                            "price":  60995
-                                        },
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/461876734",
-                                            "price":  61530
-                                        }
-                                    ],
-                         "lowestPrice":  60295,
-                         "lowestSource":  "AutoTrader",
-                         "removedDate":  "2026-11-22"
                      },
                      {
                          "id":  "1FT6W1EV0PWG35259",
@@ -2654,39 +2603,6 @@
                                           ]
                      },
                      {
-                         "id":  "1FT6W5L78SWG22179",
-                         "year":  2025,
-                         "trim":  "Lariat",
-                         "mileage":  10111,
-                         "location":  "Newark, CA",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-14",
-                         "status":  "removed",
-                         "removedDate":  "2026-11-22",
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/464287039",
-                                            "price":  65782
-                                        }
-                                    ],
-                         "lowestPrice":  65782,
-                         "lowestSource":  "CarGurus",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-14",
-                                                  "price":  68349
-                                              },
-                                              {
-                                                  "date":  "2026-11-15",
-                                                  "price":  65782
-                                              }
-                                          ]
-                     },
-                     {
                          "id":  "1FT6W7L75RWG33159",
                          "year":  2024,
                          "trim":  "Platinum",
@@ -2733,44 +2649,6 @@
                                           ]
                      },
                      {
-                         "id":  "1FT6W3L71RWG25438",
-                         "year":  2024,
-                         "trim":  "Flash",
-                         "mileage":  2915,
-                         "location":  "Folsom, CA",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-14",
-                         "status":  "removed",
-                         "removedDate":  "2026-11-22",
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/464318015",
-                                            "price":  57329
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/56e9a41d-6f42-4c94-8e65-9f178656a070/",
-                                            "price":  57416
-                                        }
-                                    ],
-                         "lowestPrice":  57329,
-                         "lowestSource":  "CarGurus",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-14",
-                                                  "price":  57416
-                                              },
-                                              {
-                                                  "date":  "2026-11-17",
-                                                  "price":  57329
-                                              }
-                                          ]
-                     },
-                     {
                          "id":  "1FT6W3L71RWG05514",
                          "year":  2024,
                          "trim":  "Flash",
@@ -2791,7 +2669,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464286852",
-                                            "price":  55121
+                                            "price":  54421
                                         }
                                     ],
                          "lowestPrice":  53577,
@@ -6699,7 +6577,7 @@
                          "id":  "1FTVW3L72RWG02035",
                          "year":  2024,
                          "trim":  "Flash",
-                         "mileage":  12116,
+                         "mileage":  12150,
                          "location":  "Sidney, OH",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -6711,6 +6589,11 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798773659",
+                                            "price":  52577
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/661248fe-29e0-4fd2-bae8-13ae82dfc15b/",
                                             "price":  52577
                                         }
                                     ],
@@ -6918,6 +6801,11 @@
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799071986",
                                             "price":  51990
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/1f74e1f7-3484-4553-bf7c-f12f4e6b9889/",
+                                            "price":  51990
                                         }
                                     ],
                          "lowestPrice":  51990,
@@ -7070,7 +6958,7 @@
                          "id":  "1FTVW3L79RWG05658",
                          "year":  2024,
                          "trim":  "Flash",
-                         "mileage":  10455,
+                         "mileage":  10462,
                          "location":  "Kent, WA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -7108,7 +6996,7 @@
                          "id":  "1FT6W5L74RWG14624",
                          "year":  2024,
                          "trim":  "Lariat",
-                         "mileage":  15389,
+                         "mileage":  15400,
                          "location":  "Kent, WA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -7214,6 +7102,34 @@
                                               {
                                                   "date":  "2026-12-22",
                                                   "price":  56000
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L71SWG00383",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  14459,
+                         "location":  "National City, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-23",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799279999",
+                                            "price":  55073
+                                        }
+                                    ],
+                         "lowestPrice":  55073,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-23",
+                                                  "price":  55073
                                               }
                                           ]
                      }
