@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-24T02:10:07-05:00",
+    "lastUpdated":  "2026-12-24T08:09:06-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -4119,7 +4119,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-25",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -4154,7 +4154,8 @@
                                                   "date":  "2026-12-24",
                                                   "price":  55462
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-24"
                      },
                      {
                          "id":  "1FT6W3L72RWG16277",
@@ -5523,12 +5524,12 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797885349",
-                                            "price":  59799
+                                            "price":  59599
                                         },
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466114557",
-                                            "price":  60084
+                                            "price":  59599
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -5536,7 +5537,7 @@
                                             "price":  59799
                                         }
                                     ],
-                         "lowestPrice":  59799,
+                         "lowestPrice":  59599,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5554,6 +5555,10 @@
                                               {
                                                   "date":  "2026-12-16",
                                                   "price":  59799
+                                              },
+                                              {
+                                                  "date":  "2026-12-24",
+                                                  "price":  59599
                                               }
                                           ]
                      },
@@ -6218,7 +6223,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-16",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -6241,7 +6246,8 @@
                                                   "date":  "2026-12-24",
                                                   "price":  60224
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-24"
                      },
                      {
                          "id":  "1FT6W7L79RWG01931",
@@ -7169,6 +7175,39 @@
                                               {
                                                   "date":  "2026-12-23",
                                                   "price":  63484
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W5L72RWG09633",
+                         "year":  2024,
+                         "trim":  "Lariat",
+                         "mileage":  15152,
+                         "location":  "Rosenberg, TX",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-24",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799412098",
+                                            "price":  57900
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467692812",
+                                            "price":  58350
+                                        }
+                                    ],
+                         "lowestPrice":  57900,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-24",
+                                                  "price":  57900
                                               }
                                           ]
                      }
