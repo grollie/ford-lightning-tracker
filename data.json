@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-23T14:10:29-05:00",
+    "lastUpdated":  "2026-12-23T20:09:10-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -2669,11 +2669,11 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464286852",
-                                            "price":  54421
+                                            "price":  53492
                                         }
                                     ],
-                         "lowestPrice":  53577,
-                         "lowestSource":  "AutoTrader",
+                         "lowestPrice":  53492,
+                         "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-16",
@@ -2698,6 +2698,10 @@
                                               {
                                                   "date":  "2026-12-23",
                                                   "price":  53577
+                                              },
+                                              {
+                                                  "date":  "2026-12-23",
+                                                  "price":  53492
                                               }
                                           ]
                      },
@@ -7151,6 +7155,62 @@
                                               {
                                                   "date":  "2026-12-23",
                                                   "price":  55073
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W7L73SWG24823",
+                         "year":  2025,
+                         "trim":  "Platinum",
+                         "mileage":  14900,
+                         "location":  "Baxley, GA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-23",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467625686",
+                                            "price":  69965
+                                        }
+                                    ],
+                         "lowestPrice":  69965,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-23",
+                                                  "price":  69965
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W7L70RWG24868",
+                         "year":  2024,
+                         "trim":  "Platinum",
+                         "mileage":  13127,
+                         "location":  "Palmyra, PA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  300,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-23",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799180393",
+                                            "price":  63484
+                                        }
+                                    ],
+                         "lowestPrice":  63484,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-23",
+                                                  "price":  63484
                                               }
                                           ]
                      }
