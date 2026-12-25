@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-25T08:09:20-05:00",
+    "lastUpdated":  "2026-12-25T14:08:43-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -5267,23 +5267,13 @@
                          "status":  "active",
                          "prices":  [
                                         {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797850399",
-                                            "price":  61987
-                                        },
-                                        {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/2fe1429a-3a30-4496-af53-8ae56a5b3be6/",
                                             "price":  61987
-                                        },
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/466072700",
-                                            "price":  62187
                                         }
                                     ],
                          "lowestPrice":  61987,
-                         "lowestSource":  "AutoTrader",
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-05",
@@ -6398,12 +6388,12 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798800624",
-                                            "price":  60712
+                                            "price":  60366
                                         },
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467021406",
-                                            "price":  61111
+                                            "price":  60765
                                         },
                                         {
                                             "source":  "Cars.com",
@@ -6411,7 +6401,7 @@
                                             "price":  60712
                                         }
                                     ],
-                         "lowestPrice":  60712,
+                         "lowestPrice":  60366,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -6425,6 +6415,10 @@
                                               {
                                                   "date":  "2026-12-18",
                                                   "price":  60712
+                                              },
+                                              {
+                                                  "date":  "2026-12-25",
+                                                  "price":  60366
                                               }
                                           ]
                      },
@@ -7005,7 +6999,7 @@
                          "id":  "1FT6W7L73SWG24823",
                          "year":  2025,
                          "trim":  "Platinum",
-                         "mileage":  14900,
+                         "mileage":  14912,
                          "location":  "Baxley, GA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
