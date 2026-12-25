@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-25T02:08:45-05:00",
+    "lastUpdated":  "2026-12-25T08:09:20-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -6910,15 +6910,15 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467421591",
-                                            "price":  57112
+                                            "price":  57113
                                         },
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/c50e02a3-3e28-4cfc-bae2-00a335786f6a/",
-                                            "price":  57112
+                                            "price":  57113
                                         }
                                     ],
-                         "lowestPrice":  57112,
+                         "lowestPrice":  57113,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
@@ -6928,6 +6928,10 @@
                                               {
                                                   "date":  "2026-12-22",
                                                   "price":  57112
+                                              },
+                                              {
+                                                  "date":  "2026-12-25",
+                                                  "price":  57113
                                               }
                                           ]
                      },
