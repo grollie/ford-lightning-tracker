@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-24T14:10:23-05:00",
+    "lastUpdated":  "2026-12-24T20:10:06-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -328,7 +328,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-10-15",
-                         "status":  "active",
+                         "status":  "removed",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-10-15",
@@ -371,7 +371,8 @@
                                         }
                                     ],
                          "lowestPrice":  51500,
-                         "lowestSource":  "AutoTrader"
+                         "lowestSource":  "AutoTrader",
+                         "removedDate":  "2026-12-24"
                      },
                      {
                          "id":  "1FT6W7L73RWG24914",
@@ -4078,7 +4079,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-25",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "CarGurus",
@@ -4105,7 +4106,8 @@
                                                   "date":  "2026-12-17",
                                                   "price":  61522
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-24"
                      },
                      {
                          "id":  "1FT6W3L70SWG01539",
