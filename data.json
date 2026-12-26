@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-25T14:09:28-05:00",
+    "lastUpdated":  "2026-12-25T20:10:08-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -5017,7 +5017,7 @@
                          "id":  "1FT6W5L73RWG17353",
                          "year":  2024,
                          "trim":  "Lariat",
-                         "mileage":  15048,
+                         "mileage":  15056,
                          "location":  "Morgan Hill, CA",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -5029,7 +5029,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465778950",
-                                            "price":  58999
+                                            "price":  56999
                                         },
                                         {
                                             "source":  "AutoTrader",
@@ -5037,12 +5037,16 @@
                                             "price":  58999
                                         }
                                     ],
-                         "lowestPrice":  58999,
+                         "lowestPrice":  56999,
                          "lowestSource":  "CarGurus",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-03",
                                                   "price":  58999
+                                              },
+                                              {
+                                                  "date":  "2026-12-25",
+                                                  "price":  56999
                                               }
                                           ]
                      },
@@ -5264,7 +5268,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-05",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "Cars.com",
@@ -5287,7 +5291,8 @@
                                                   "date":  "2026-12-08",
                                                   "price":  61987
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-25"
                      },
                      {
                          "id":  "1FT6W5L7XSWG18926",
