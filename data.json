@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-26T02:09:09-05:00",
+    "lastUpdated":  "2026-12-26T08:07:56-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -5401,7 +5401,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/39c01cab-87be-4cfa-8ba6-2589afa19ee0/",
-                                            "price":  59799
+                                            "price":  59599
                                         }
                                     ],
                          "lowestPrice":  59599,
