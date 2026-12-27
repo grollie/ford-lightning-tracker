@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-26T14:10:49-05:00",
+    "lastUpdated":  "2026-12-26T20:11:07-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -6351,15 +6351,19 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/661248fe-29e0-4fd2-bae8-13ae82dfc15b/",
-                                            "price":  52577
+                                            "price":  53377
                                         }
                                     ],
-                         "lowestPrice":  52577,
+                         "lowestPrice":  53377,
                          "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-17",
                                                   "price":  52577
+                                              },
+                                              {
+                                                  "date":  "2026-12-26",
+                                                  "price":  53377
                                               }
                                           ]
                      },
@@ -7032,6 +7036,34 @@
                                               {
                                                   "date":  "2026-12-24",
                                                   "price":  55316
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L73RWG06194",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  10281,
+                         "location":  "Atlanta, GA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-26",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799510198",
+                                            "price":  51098
+                                        }
+                                    ],
+                         "lowestPrice":  51098,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-26",
+                                                  "price":  51098
                                               }
                                           ]
                      }
