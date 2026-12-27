@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-27T08:10:28-05:00",
+    "lastUpdated":  "2026-12-27T08:13:21-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -189,7 +189,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-10-10",
-                         "status":  "active",
+                         "status":  "removed",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-10-10",
@@ -228,7 +228,8 @@
                                         }
                                     ],
                          "lowestPrice":  55959,
-                         "lowestSource":  "CarGurus"
+                         "lowestSource":  "CarGurus",
+                         "removedDate":  "2026-12-27"
                      },
                      {
                          "id":  "1FT6W1EV6PWG11208",
@@ -534,7 +535,7 @@
                          "id":  "1FT6W1EV0PWG35259",
                          "year":  2023,
                          "trim":  "XLT",
-                         "mileage":  12594,
+                         "mileage":  12595,
                          "location":  "Medina, NY",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -582,7 +583,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/461704232",
-                                            "price":  45170
+                                            "price":  44170
                                         }
                                     ],
                          "lowestPrice":  44170,
@@ -1513,11 +1514,11 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/93d299d9-2c58-4041-a942-fd552590982c/",
-                                            "price":  53998
+                                            "price":  51998
                                         }
                                     ],
-                         "lowestPrice":  52993,
-                         "lowestSource":  "AutoTrader",
+                         "lowestPrice":  51998,
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-11-09",
@@ -1546,6 +1547,10 @@
                                               {
                                                   "date":  "2026-12-19",
                                                   "price":  52993
+                                              },
+                                              {
+                                                  "date":  "2026-12-27",
+                                                  "price":  51998
                                               }
                                           ]
                      },
@@ -1766,7 +1771,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/928640d3-528b-403d-b536-ce65adcf5a13/",
-                                            "price":  55500
+                                            "price":  55400
                                         }
                                     ],
                          "lowestPrice":  55400,
@@ -4031,7 +4036,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-30",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -4068,7 +4073,8 @@
                                                   "date":  "2026-12-22",
                                                   "price":  52325
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-27"
                      },
                      {
                          "id":  "1FTVW5L78SWG15065",
@@ -4309,7 +4315,7 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/465613419",
-                                            "price":  53991
+                                            "price":  53492
                                         },
                                         {
                                             "source":  "AutoTrader",
@@ -5083,7 +5089,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-05",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -5115,7 +5121,8 @@
                                                   "date":  "2026-12-26",
                                                   "price":  58889
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-27"
                      },
                      {
                          "id":  "1FT6W3LUXSWG15034",
@@ -5460,11 +5467,6 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466575422",
                                             "price":  55685
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/e2da710a-4b50-4351-9360-5ee9ca44f684/",
-                                            "price":  55647
                                         }
                                     ],
                          "lowestPrice":  55647,
@@ -6141,11 +6143,6 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467021406",
                                             "price":  60765
-                                        },
-                                        {
-                                            "source":  "Cars.com",
-                                            "url":  "https://www.cars.com/vehicledetail/bce2f4d3-447a-4fca-9d8a-e31cc108e0a6/",
-                                            "price":  60712
                                         }
                                     ],
                          "lowestPrice":  60366,
@@ -6944,6 +6941,34 @@
                                               {
                                                   "date":  "2026-12-27",
                                                   "price":  60889
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L77RWG03668",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  18518,
+                         "location":  "Fairfield, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-27",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467774761",
+                                            "price":  51911
+                                        }
+                                    ],
+                         "lowestPrice":  51911,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-27",
+                                                  "price":  51911
                                               }
                                           ]
                      }
