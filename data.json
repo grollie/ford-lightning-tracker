@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-27T20:10:16-05:00",
+    "lastUpdated":  "2026-12-28T02:09:55-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1186,43 +1186,6 @@
                          "lowestSource":  "AutoTrader"
                      },
                      {
-                         "id":  "1FT6W3LU2SWG28683",
-                         "year":  2025,
-                         "trim":  "Flash",
-                         "mileage":  14227,
-                         "location":  "Apex, NC",
-                         "proPower":  true,
-                         "extendedRangeBattery":  true,
-                         "epaRangeMiles":  320,
-                         "noAccidents":  true,
-                         "firstSeen":  "2026-11-03",
-                         "status":  "removed",
-                         "prices":  [
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/463185782",
-                                            "price":  59363
-                                        }
-                                    ],
-                         "lowestPrice":  59363,
-                         "lowestSource":  "CarGurus",
-                         "priceHistory":  [
-                                              {
-                                                  "date":  "2026-11-03",
-                                                  "price":  60165
-                                              },
-                                              {
-                                                  "date":  "2026-11-13",
-                                                  "price":  60164
-                                              },
-                                              {
-                                                  "date":  "2026-11-24",
-                                                  "price":  59363
-                                              }
-                                          ],
-                         "removedDate":  "2026-11-27"
-                     },
-                     {
                          "id":  "1FT6W7L73SWG18181",
                          "year":  2025,
                          "trim":  "Platinum",
@@ -1923,15 +1886,15 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/796084854",
-                                            "price":  52353
+                                            "price":  52065
                                         },
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/464133570",
-                                            "price":  52559
+                                            "price":  52065
                                         }
                                     ],
-                         "lowestPrice":  52353,
+                         "lowestPrice":  52065,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -1961,6 +1924,10 @@
                                               {
                                                   "date":  "2026-12-18",
                                                   "price":  52353
+                                              },
+                                              {
+                                                  "date":  "2026-12-28",
+                                                  "price":  52065
                                               }
                                           ]
                      },
