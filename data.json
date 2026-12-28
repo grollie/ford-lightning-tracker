@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-27T14:10:11-05:00",
+    "lastUpdated":  "2026-12-27T20:10:16-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -2587,7 +2587,7 @@
                          "epaRangeMiles":  300,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-20",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -2632,7 +2632,8 @@
                                                   "date":  "2026-12-25",
                                                   "price":  59894
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-27"
                      },
                      {
                          "id":  "1FT6W3L78RWG07860",
@@ -5462,6 +5463,11 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466575422",
                                             "price":  55685
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/e2da710a-4b50-4351-9360-5ee9ca44f684/",
+                                            "price":  55647
                                         }
                                     ],
                          "lowestPrice":  55647,
@@ -6138,6 +6144,11 @@
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/467021406",
                                             "price":  60765
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/bce2f4d3-447a-4fca-9d8a-e31cc108e0a6/",
+                                            "price":  60366
                                         }
                                     ],
                          "lowestPrice":  60366,
