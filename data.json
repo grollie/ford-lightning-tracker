@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-28T02:09:55-05:00",
+    "lastUpdated":  "2026-12-28T08:10:52-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -125,16 +125,16 @@
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/459209921",
-                                            "price":  66553
+                                            "price":  66561
                                         },
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/791289951",
-                                            "price":  65528
+                                            "price":  66230
                                         }
                                     ],
                          "lowestPrice":  65528,
-                         "lowestSource":  "AutoTrader"
+                         "lowestSource":  "Cars.com"
                      },
                      {
                          "id":  "1FTVW3L7XSWG02399",
@@ -3402,7 +3402,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/afa2c0af-1a21-4ea4-8669-573bb7789e84/",
-                                            "price":  55978
+                                            "price":  55488
                                         },
                                         {
                                             "source":  "AutoTrader",
@@ -3976,6 +3976,11 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799305327",
+                                            "price":  52950
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467855252",
                                             "price":  52950
                                         }
                                     ],
@@ -5872,12 +5877,12 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798693122",
-                                            "price":  59999
+                                            "price":  59900
                                         },
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/f107a19c-cce4-40f1-94ab-8596eff3f3c5/",
-                                            "price":  59999
+                                            "price":  59900
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -5885,7 +5890,7 @@
                                             "price":  60199
                                         }
                                     ],
-                         "lowestPrice":  59999,
+                         "lowestPrice":  59900,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5895,6 +5900,10 @@
                                               {
                                                   "date":  "2026-12-17",
                                                   "price":  59999
+                                              },
+                                              {
+                                                  "date":  "2026-12-28",
+                                                  "price":  59900
                                               }
                                           ]
                      },
