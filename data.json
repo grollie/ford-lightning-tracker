@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-29T02:07:08-05:00",
+    "lastUpdated":  "2026-12-29T02:11:13-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -6150,23 +6150,13 @@
                          "status":  "active",
                          "prices":  [
                                         {
-                                            "source":  "AutoTrader",
-                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798800624",
-                                            "price":  60366
-                                        },
-                                        {
-                                            "source":  "CarGurus",
-                                            "url":  "https://www.cargurus.com/details/467021406",
-                                            "price":  60765
-                                        },
-                                        {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/bce2f4d3-447a-4fca-9d8a-e31cc108e0a6/",
                                             "price":  60366
                                         }
                                     ],
                          "lowestPrice":  60366,
-                         "lowestSource":  "AutoTrader",
+                         "lowestSource":  "Cars.com",
                          "priceHistory":  [
                                               {
                                                   "date":  "2026-12-17",
