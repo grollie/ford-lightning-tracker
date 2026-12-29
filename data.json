@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-29T08:10:48-05:00",
+    "lastUpdated":  "2026-12-29T08:11:49-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3584,7 +3584,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-25",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -3623,7 +3623,8 @@
                                                   "date":  "2026-12-27",
                                                   "price":  53993
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-29"
                      },
                      {
                          "id":  "1FT6W5L77SWG30273",
@@ -6155,7 +6156,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-17",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "Cars.com",
@@ -6182,7 +6183,8 @@
                                                   "date":  "2026-12-25",
                                                   "price":  60366
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-29"
                      },
                      {
                          "id":  "1FTVW3L72RWG02035",
@@ -6451,7 +6453,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-12-20",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -6470,7 +6472,8 @@
                                                   "date":  "2026-12-28",
                                                   "price":  52332
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-29"
                      },
                      {
                          "id":  "1FT6W3LU9SWG13842",
