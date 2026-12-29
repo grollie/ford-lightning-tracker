@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-29T02:11:13-05:00",
+    "lastUpdated":  "2026-12-29T08:10:48-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -5221,10 +5221,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/797497011",
-                                            "price":  59900
+                                            "price":  56900
                                         }
                                     ],
-                         "lowestPrice":  59900,
+                         "lowestPrice":  56900,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5242,6 +5242,10 @@
                                               {
                                                   "date":  "2026-12-16",
                                                   "price":  59900
+                                              },
+                                              {
+                                                  "date":  "2026-12-29",
+                                                  "price":  56900
                                               }
                                           ]
                      },
@@ -5805,15 +5809,15 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798445727",
-                                            "price":  63690
+                                            "price":  62690
                                         },
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466675203",
-                                            "price":  63690
+                                            "price":  62690
                                         }
                                     ],
-                         "lowestPrice":  63690,
+                         "lowestPrice":  62690,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5827,6 +5831,10 @@
                                               {
                                                   "date":  "2026-12-22",
                                                   "price":  63690
+                                              },
+                                              {
+                                                  "date":  "2026-12-29",
+                                                  "price":  62690
                                               }
                                           ]
                      },
@@ -7018,7 +7026,7 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799565945",
-                                            "price":  57079
+                                            "price":  57251
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -7108,6 +7116,34 @@
                                               {
                                                   "date":  "2026-12-28",
                                                   "price":  62000
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L73RWG00282",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  16215,
+                         "location":  "Newark, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-29",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467928197",
+                                            "price":  56521
+                                        }
+                                    ],
+                         "lowestPrice":  56521,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-29",
+                                                  "price":  56521
                                               }
                                           ]
                      }
