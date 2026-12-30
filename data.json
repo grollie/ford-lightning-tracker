@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-29T20:10:07-05:00",
+    "lastUpdated":  "2026-12-29T20:12:15-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -3320,7 +3320,7 @@
                          "epaRangeMiles":  320,
                          "noAccidents":  true,
                          "firstSeen":  "2026-11-24",
-                         "status":  "active",
+                         "status":  "removed",
                          "prices":  [
                                         {
                                             "source":  "AutoTrader",
@@ -3343,7 +3343,8 @@
                                                   "date":  "2026-12-20",
                                                   "price":  58500
                                               }
-                                          ]
+                                          ],
+                         "removedDate":  "2026-12-29"
                      },
                      {
                          "id":  "1FTVW3L75RWG23557",
@@ -7171,6 +7172,100 @@
                                               {
                                                   "date":  "2026-12-29",
                                                   "price":  56521
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3L70RWG03057",
+                         "year":  2024,
+                         "trim":  "Flash",
+                         "mileage":  13326,
+                         "location":  "Lake Park, FL",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-29",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799651978",
+                                            "price":  53900
+                                        },
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467978855",
+                                            "price":  53900
+                                        },
+                                        {
+                                            "source":  "Cars.com",
+                                            "url":  "https://www.cars.com/vehicledetail/2fef6223-87c6-4cc5-b6f3-baabddfb1484/",
+                                            "price":  53900
+                                        }
+                                    ],
+                         "lowestPrice":  53900,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-29",
+                                                  "price":  53900
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W7L75RWG18807",
+                         "year":  2024,
+                         "trim":  "Platinum",
+                         "mileage":  16805,
+                         "location":  "Plainfield, IL",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-29",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "CarGurus",
+                                            "url":  "https://www.cargurus.com/details/467968416",
+                                            "price":  64997
+                                        }
+                                    ],
+                         "lowestPrice":  64997,
+                         "lowestSource":  "CarGurus",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-29",
+                                                  "price":  64997
+                                              }
+                                          ]
+                     },
+                     {
+                         "id":  "1FT6W3LU0SWG26043",
+                         "year":  2025,
+                         "trim":  "Flash",
+                         "mileage":  16449,
+                         "location":  "Half Moon Bay, CA",
+                         "proPower":  true,
+                         "extendedRangeBattery":  true,
+                         "epaRangeMiles":  320,
+                         "noAccidents":  true,
+                         "firstSeen":  "2026-12-29",
+                         "status":  "active",
+                         "prices":  [
+                                        {
+                                            "source":  "AutoTrader",
+                                            "url":  "https://www.autotrader.com/cars-for-sale/vehicle/799657167",
+                                            "price":  59750
+                                        }
+                                    ],
+                         "lowestPrice":  59750,
+                         "lowestSource":  "AutoTrader",
+                         "priceHistory":  [
+                                              {
+                                                  "date":  "2026-12-29",
+                                                  "price":  59750
                                               }
                                           ]
                      }
