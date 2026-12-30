@@ -1,5 +1,5 @@
 {
-    "lastUpdated":  "2026-12-29T14:11:06-05:00",
+    "lastUpdated":  "2026-12-29T20:10:07-05:00",
     "criteria":  {
                      "alert":  {
                                    "maxMileage":  20000,
@@ -1187,7 +1187,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/d19a7d1c-19c4-4d69-9664-4146adcc5576/",
-                                            "price":  62987
+                                            "price":  62487
                                         }
                                     ],
                          "lowestPrice":  62487,
@@ -3169,7 +3169,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/ed930143-761c-46d3-b3c5-1d5db16f3a98/",
-                                            "price":  59487
+                                            "price":  58987
                                         }
                                     ],
                          "lowestPrice":  58987,
@@ -3366,7 +3366,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/951a65e7-960f-4f43-8477-a1a431ff2b1d/",
-                                            "price":  61987
+                                            "price":  60987
                                         }
                                     ],
                          "lowestPrice":  60987,
@@ -3784,7 +3784,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/ba0fbbb7-bb98-42da-a465-853ccc55fe93/",
-                                            "price":  59987
+                                            "price":  58987
                                         }
                                     ],
                          "lowestPrice":  58987,
@@ -4723,10 +4723,10 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/795360893",
-                                            "price":  54889
+                                            "price":  53973
                                         }
                                     ],
-                         "lowestPrice":  54889,
+                         "lowestPrice":  53973,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -4756,6 +4756,10 @@
                                               {
                                                   "date":  "2026-12-23",
                                                   "price":  54889
+                                              },
+                                              {
+                                                  "date":  "2026-12-29",
+                                                  "price":  53973
                                               }
                                           ]
                      },
@@ -5594,7 +5598,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/5950b00b-7cd1-4aaf-8cdd-fbb6f798a182/",
-                                            "price":  61987
+                                            "price":  61487
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -5698,7 +5702,7 @@
                          "id":  "1FT6W5L71SWG11914",
                          "year":  2025,
                          "trim":  "Lariat",
-                         "mileage":  15783,
+                         "mileage":  15779,
                          "location":  "Kansas City, KS",
                          "proPower":  true,
                          "extendedRangeBattery":  true,
@@ -5710,15 +5714,15 @@
                                         {
                                             "source":  "AutoTrader",
                                             "url":  "https://www.autotrader.com/cars-for-sale/vehicle/798255189",
-                                            "price":  63374
+                                            "price":  62949
                                         },
                                         {
                                             "source":  "CarGurus",
                                             "url":  "https://www.cargurus.com/details/466462931",
-                                            "price":  63374
+                                            "price":  62949
                                         }
                                     ],
-                         "lowestPrice":  63374,
+                         "lowestPrice":  62949,
                          "lowestSource":  "AutoTrader",
                          "priceHistory":  [
                                               {
@@ -5732,6 +5736,10 @@
                                               {
                                                   "date":  "2026-12-18",
                                                   "price":  63374
+                                              },
+                                              {
+                                                  "date":  "2026-12-29",
+                                                  "price":  62949
                                               }
                                           ]
                      },
@@ -6136,7 +6144,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/e1abf692-9927-4fb4-a351-03f643c57a18/",
-                                            "price":  62987
+                                            "price":  62487
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -6612,7 +6620,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/4a20df7e-4868-4c38-8101-bfb4509fa3c3/",
-                                            "price":  62998
+                                            "price":  61987
                                         },
                                         {
                                             "source":  "CarGurus",
@@ -6654,7 +6662,7 @@
                                         {
                                             "source":  "Cars.com",
                                             "url":  "https://www.cars.com/vehicledetail/f3601518-100e-4910-89d8-720836170cbc/",
-                                            "price":  61987
+                                            "price":  61487
                                         },
                                         {
                                             "source":  "CarGurus",
